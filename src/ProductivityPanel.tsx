@@ -180,13 +180,13 @@ export function ProductivityPanel({
       active = false;
     };
   }, [snapshot, user, demo, stored]);
+  const running = timer !== null && timer.runningSince !== null && !timer.finished;
   useEffect(() => {
     // Keep idle forms stable; only an active timer needs second-by-second updates.
     // Refresh due dates while idle without rebuilding the whole panel every second.
-    const running = timer !== null && timer.runningSince !== null && !timer.finished;
     const id = window.setInterval(() => setTick(Date.now()), running ? 1000 : 60000);
     return () => clearInterval(id);
-  }, [timer?.runningSince, timer?.finished]);
+  }, [running]);
   useEffect(() => {
     if (!timer) return;
     const next = advance(timer, tick);
