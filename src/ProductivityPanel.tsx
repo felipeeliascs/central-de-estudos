@@ -180,10 +180,13 @@ export function ProductivityPanel({
       active = false;
     };
   }, [snapshot, user, demo, stored]);
+  const running = timer !== null && timer.runningSince !== null && !timer.finished;
   useEffect(() => {
-    const id = window.setInterval(() => setTick(Date.now()), 1000);
+    // Keep idle forms stable; only an active timer needs second-by-second updates.
+    // Refresh due dates while idle without rebuilding the whole panel every second.
+    const id = window.setInterval(() => setTick(Date.now()), running ? 1000 : 60000);
     return () => clearInterval(id);
-  }, []);
+  }, [running]);
   useEffect(() => {
     if (!timer) return;
     const next = advance(timer, tick);
@@ -196,6 +199,7 @@ export function ProductivityPanel({
     if (next) localStorage.setItem(key(user), JSON.stringify(next));
     else localStorage.removeItem(key(user));
     setTimer(next);
+    setTick(Date.now());
   }
   async function run(
     action: () => Promise<void>,
@@ -448,14 +452,13 @@ export function ProductivityPanel({
       !ancestors(nodes, n.id).some((x) => x.catalog_archived) &&
       matches(n.id),
   );
-  const priority =
-    source && settings
-      ? generatePlan(source, settings, today)
-          .blocks.filter(
-            (b) => !b.completed && !b.waiting && b.topicIds.some(matches),
-          )
-          .slice(0, 5)
-      : [];
+  const plannedBlocks = useMemo(
+    () => source && settings ? generatePlan(source, settings, today).blocks : [],
+    [source, settings, today],
+  );
+  const priority = plannedBlocks
+    .filter((b) => !b.completed && !b.waiting && b.topicIds.some(matches))
+    .slice(0, 5);
   function evidence(id: string): Evidence {
     const evidenceTopics = equivalentEvidenceIds(id,source?.equivalences ?? []);
     const ss = (data?.sessions ?? []).filter((s) => evidenceTopics.has(s.topic_id));

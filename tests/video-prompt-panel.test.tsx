@@ -44,3 +44,14 @@ it("copia prompt de incidência sem quantidade fixa e oferece atalho do importad
  await user.click(screen.getByRole("button",{name:"Abrir importador de incidência"}));
  expect(open).toHaveBeenCalledOnce();
 });
+
+it("encaminha legislação, resumos e mapas ao acervo centralizado", async () => {
+ const user=userEvent.setup(); const openLibrary=vi.fn();
+ render(<PromptPanel nodes={[]} user="teste" demo close={()=>{}} openImporter={()=>{}} openLibrary={openLibrary}/>);
+ for(const model of ["legislacao","resumos","mapas"]) {
+  await user.selectOptions(screen.getByLabelText("Modelo"),model);
+  await user.click(screen.getByRole("button",{name:"Abrir importador da Biblioteca"}));
+  expect(screen.queryByText(/A resposta é textual/)).toBeNull();
+ }
+ expect(openLibrary).toHaveBeenCalledTimes(3);
+});

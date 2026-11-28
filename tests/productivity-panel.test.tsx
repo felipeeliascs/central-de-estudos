@@ -1,10 +1,11 @@
-import { afterEach, expect, it } from "vitest";
+import { afterEach, expect, it, vi } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { ProductivityPanel } from "../src/ProductivityPanel";
 import { demoData, demoUser } from "../src/demo";
 afterEach(() => {
   cleanup();
+  vi.restoreAllMocks();
   localStorage.clear();
 });
 it("registra uma sessão manual e um resultado externo e os mostra no dashboard", async () => {
@@ -57,4 +58,26 @@ it("registra uma sessão manual e um resultado externo e os mostra no dashboard"
   expect(
     within(dialog).getByText(/Horas líquidas no período/).textContent,
   ).toContain("00:30:00");
+});
+
+it("atualiza por segundo somente enquanto o cronômetro está ativo", async () => {
+  const interval = vi.spyOn(window, "setInterval");
+  const user = userEvent.setup();
+  const mounted = render(
+    <ProductivityPanel snapshot={demoData()} user={demoUser} demo close={() => {}} />,
+  );
+  await screen.findByText("Registrar sessão manual");
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(60000);
+  await user.selectOptions(screen.getByLabelText("Concurso", { exact: true }), "demo-contest");
+  await user.selectOptions(screen.getByLabelText("Disciplina", { exact: true }), "demo-discipline");
+  await user.selectOptions(screen.getByLabelText("Assunto ou subassunto"), "demo-topic");
+  await user.click(screen.getByRole("button", { name: "Iniciar cronômetro" }));
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(1000);
+  await user.click(screen.getByRole("button", { name: "Pausar" }));
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(60000);
+  await user.click(screen.getByRole("button", { name: /Retomar/ }));
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(1000);
+  const clear = vi.spyOn(window, "clearInterval");
+  mounted.unmount();
+  expect(clear).toHaveBeenCalled();
 });
