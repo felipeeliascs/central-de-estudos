@@ -1,0 +1,40 @@
+{
+  "description": "CORPUS INTEIRAMENTE FICTÍCIO. Duas provas autorais de validação de software. Não são provas da VUNESP e não fornecem incidência real para Guaratinguetá.",
+  "use": "Somente concurso qa-guaratingueta-prompts-20261128, restrito ao administrador.",
+  "exams": [
+    {
+      "id": "qa-prova-a",
+      "date": "2026-11-27",
+      "questions": [
+        {
+          "id": "qa-a1",
+          "items": [
+            "ce-01"
+          ],
+          "statement": "Cenário fictício A: identificar a legislação educacional aplicada ao projeto pedagógico."
+        }
+      ]
+    },
+    {
+      "id": "qa-prova-b",
+      "date": "2026-11-28",
+      "questions": [
+        {
+          "id": "qa-b1",
+          "items": [
+            "pt-04"
+          ],
+          "statement": "Cenário fictício B: reconhecer pontuação em frase com expressão inicial deslocada."
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "measure": "exams",
+    "sample": 2,
+    "occurrences": {
+      "ce-01": 1,
+      "pt-04": 1
+    }
+  }
+}
