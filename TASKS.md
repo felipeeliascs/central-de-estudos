@@ -442,3 +442,16 @@ Consulte [decisões, simulação do edital e limitações](JSON-IMPORTACAO-ASSIS
 - [ ] Cadastrar/disponibilizar em produção somente após revisão e autorização específica; esta tarefa é uma simulação.
 
 Decisões, matriz de cobertura e limites em [RELATORIO-GUARATINGUETA.md](RELATORIO-GUARATINGUETA.md). Nenhuma migração nova.
+
+
+## Auditoria dos 15 prompts e JSON — 28/11/2026
+
+- [x] Capturar os 15 modelos pela interface administrativa e exercitar respostas com dados de QA identificados.
+- [x] Confirmar cadastro restrito, retificação preservando recursos, vídeo/duplicata/referência inválida, Biblioteca, cartões, questões, simulado de 50 questões e trilha de 175 conteúdos.
+- [x] Revisar contratos dos modelos, lotes de simulados, IDs, chaves JSON repetidas e campos desconhecidos de flashcards.
+- [x] Reduzir atualizações ociosas de Desempenho e memoizar o cálculo do plano; acrescentar testes de cronômetro e atalhos da Biblioteca.
+- [ ] Confirmar prévia positiva, gravação e reimportação de incidência no navegador; interação da tela bloqueada, apesar de validação local positiva.
+- [ ] Validar upload real e fluxos integrados em homologação separada; o QA restrito desta sessão usa o Supabase de produção.
+- [ ] Revisar PR #8 e autorizar separadamente merge/publicação. Nenhuma migração nova.
+
+Evidências, distinção entre conteúdo fictício e real, efeitos na conta administrativa e limites em [RELATORIO-PROMPTS-JSON.md](RELATORIO-PROMPTS-JSON.md). Resultado final do CI registrado no PR #8.
