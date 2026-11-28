@@ -71,7 +71,7 @@ it("atualiza por segundo somente enquanto o cronômetro está ativo", async () =
   await user.selectOptions(screen.getByLabelText("Concurso", { exact: true }), "demo-contest");
   await user.selectOptions(screen.getByLabelText("Disciplina", { exact: true }), "demo-discipline");
   await user.selectOptions(screen.getByLabelText("Assunto ou subassunto"), "demo-topic");
-  await user.click(screen.getByRole("button", { name: "Iniciar" }));
+  await user.click(screen.getByRole("button", { name: "Iniciar cronômetro" }));
   expect(interval.mock.calls.at(-1)?.[1]).toBe(1000);
   await user.click(screen.getByRole("button", { name: "Pausar" }));
   expect(interval.mock.calls.at(-1)?.[1]).toBe(60000);
