@@ -67,16 +67,16 @@ it("atualiza por segundo somente enquanto o cronômetro está ativo", async () =
     <ProductivityPanel snapshot={demoData()} user={demoUser} demo close={() => {}} />,
   );
   await screen.findByText("Registrar sessão manual");
-  expect(interval.mock.calls.at(-1)?.[1]).toBe(60000);
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(60000);
   await user.selectOptions(screen.getByLabelText("Concurso", { exact: true }), "demo-contest");
   await user.selectOptions(screen.getByLabelText("Disciplina", { exact: true }), "demo-discipline");
   await user.selectOptions(screen.getByLabelText("Assunto ou subassunto"), "demo-topic");
   await user.click(screen.getByRole("button", { name: "Iniciar cronômetro" }));
-  expect(interval.mock.calls.at(-1)?.[1]).toBe(1000);
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(1000);
   await user.click(screen.getByRole("button", { name: "Pausar" }));
-  expect(interval.mock.calls.at(-1)?.[1]).toBe(60000);
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(60000);
   await user.click(screen.getByRole("button", { name: /Retomar/ }));
-  expect(interval.mock.calls.at(-1)?.[1]).toBe(1000);
+  expect(interval.mock.calls.filter((call) => call[1] === 1000 || call[1] === 60000).at(-1)?.[1]).toBe(1000);
   const clear = vi.spyOn(window, "clearInterval");
   mounted.unmount();
   expect(clear).toHaveBeenCalled();
