@@ -63,3 +63,17 @@ Antes de declarar a jornada integral concluída, faltam:
 - revisar a cópia QA e seus indicadores antes de decidir o que arquivar. Não remover registros de produção automaticamente.
 
 A correção de prompts e a validação estrita reduzem erros conhecidos, mas não garantem a qualidade ou conformidade de todas as futuras respostas de IA. Dados históricos sem fonte suficiente continuam como “Sem dados de incidência”.
+
+
+## Atualização posterior à publicação — produção restrita
+
+O usuário confirmou a cópia [VALIDAÇÃO RESTRITA] como destino e esclareceu que a meta é validar os prompts, JSON e todos os fluxos de importação, não montar um curso completo.
+
+- PR #8 incorporado e publicação manual #145 aprovada, com 182 testes.
+- Incidência positiva confirmada no navegador: 2 registros alterados. Repetição: 0 alterações e 0 erros; duas duplicatas preservadas.
+- Envio por arquivo real `.json` confirmado nesta etapa, inclusive leitura UTF-8/BOM e prévia com os mesmos 2 assuntos, 0 alterações e 0 erros. O arquivo contém somente o corpus fictício já descrito; nenhuma nova gravação foi necessária.
+- Mapa textual reencontrado em Legislação → Mapas mentais; incidências localizadas em Legislação/Pontuação.
+- Identificado problema de navegação: o assunto pai não mostrava seus subassuntos na área principal. A correção reutiliza os cartões existentes e acrescenta regressão de acesso ao mapa e vídeo.
+- Cada evidência acima atualiza as pendências históricas anteriores deste relatório. Upload de JSON confirmado não equivale a homologar o Storage de PDFs/fotos nem o isolamento entre duas contas.
+
+As duas incidências continuam fictícias e restritas ao QA. Não são uma estimativa histórica oficial da VUNESP.
