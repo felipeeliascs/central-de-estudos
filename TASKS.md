@@ -469,6 +469,15 @@ Evidências, distinção entre conteúdo fictício e real, efeitos na conta admi
 O objetivo reafirmado pelo usuário é auditar os 15 prompts e seus contratos/importadores. Não ampliar artificialmente a quantidade de conteúdo, nem converter o corpus fictício em incidência real.
 
 
+## 29/11/2026 — Menu lateral sem árvore do edital
+
+- [x] Remover do menu a navegação “Concursos, disciplinas e assuntos”, seu cabeçalho e a busca na hierarquia.
+- [x] Remover a renderização recursiva e o estado de busca que atendiam apenas a esse bloco.
+- [x] Manter o acesso por Meus concursos e a navegação de disciplinas, assuntos e subassuntos no conteúdo principal.
+- [x] Adaptar os testes de cadastro/navegação ao fluxo pela página e conferir a ausência do bloco no menu.
+- Validação: GitHub Actions do PR, com lint, testes, build e navegador/responsividade. Sem migrações.
+
+
 ## 29/11/2026 — Percentuais de incidência e substituição por lote
 
 - [x] Destacar o percentual da amostra nos assuntos e no cabeçalho recolhido, preservando unidade, amostra, banca, período e fonte.
