@@ -48,6 +48,7 @@ export function PromptPanel({
   const [role, setRole] = useState("");
   const [author, setAuthor] = useState("");
   const [work, setWork] = useState("");
+  const [trailEvidenceStatus, setTrailEvidenceStatus] = useState<"loading"|"ready"|"error">("loading");
   const [trailIncidence, setTrailIncidence] = useState<Incidence[]>([]);
   const [incidenceMeasure, setIncidenceMeasure] = useState<"exams" | "questions">("exams");
   const [videoMode, setVideoMode] = useState<"fixed" | "complete">("fixed");
@@ -120,9 +121,9 @@ export function PromptPanel({
   useEffect(() => {
     if (id !== "trilhas") return;
     let active = true;
-    setTrailIncidence([]);
-    readHistoricalIncidence(user,demo).then(rows=>{if(active)setTrailIncidence(rows);})
-      .catch(e=>{if(active)setError("Não foi possível consultar incidência da trilha: "+(e as Error).message);});
+    setTrailIncidence([]); setTrailEvidenceStatus("loading");
+    readHistoricalIncidence(user,demo).then(rows=>{if(active){setTrailIncidence(rows);setTrailEvidenceStatus("ready");}})
+      .catch(e=>{if(active){setTrailEvidenceStatus("error");setError("Não foi possível consultar incidência da trilha: "+(e as Error).message);}});
     return ()=>{active=false;};
   },[id,user,demo]);
   const all = [...templates, ...custom];
@@ -173,6 +174,7 @@ export function PromptPanel({
   catch (e) { previewText = "Corrija o contexto antes de copiar: " + (e as Error).message; }
   async function copy() {
     try {
+      if (selected.id === "trilhas" && trailEvidenceStatus !== "ready") throw new Error("Aguarde a consulta da incidência da trilha; em caso de falha, reabra o módulo.");
       if (selected.id === "trilhas" && (!contest || !subjects.length)) throw new Error("Selecione um concurso com assuntos antes de copiar.");
       if ((selected.id === "videos" || selected.id === "incidencia-json")) parseContest(existing);
       if (selected.target === "questions" && selected.id !== "simulados" && !topic)
@@ -518,7 +520,7 @@ export function PromptPanel({
             </pre>
           </details>
           <div className="catalog-actions">
-            <button className="primary" onClick={() => void copy()}>
+            <button className="primary" disabled={selected.id === "trilhas" && trailEvidenceStatus !== "ready"} onClick={() => void copy()}>
               Copiar prompt
             </button>
             <a
