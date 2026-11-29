@@ -20,9 +20,9 @@ it("mostra ausência de evidência para assunto sem amostra", async () => {
 it("exibe denominador, banca, período e fonte sem confundir com probabilidade", async () => {
   read.mockResolvedValue([{ topic_id: "t", board: "Banca fictícia", sample: 20, occurrences: 5, source_url: "https://example.org/provas", period_start: "2020-01-01", period_end: "2025-12-31", measure: "questions" }]);
   show();
-  await screen.findByText(/25% das questões \\(5\\/20 questões\\)/);
-  expect(screen.getByText(/25% das questões \\(5\\/20 questões\\)/).textContent).toContain("5/20 questões");
-  expect(screen.getByText(/25% das questões \\(5\\/20 questões\\)/).textContent).toContain("2020-01-01 a 2025-12-31");
+  await screen.findByText(/25% das questões [(]5.20 questões[)]/);
+  expect(screen.getByText(/25% das questões [(]5.20 questões[)]/).textContent).toContain("5/20 questões");
+  expect(screen.getByText(/25% das questões [(]5.20 questões[)]/).textContent).toContain("2020-01-01 a 2025-12-31");
   expect(screen.getByRole("link", { name: "Fonte da amostra" }).getAttribute("href")).toBe("https://example.org/provas");
   expect(screen.getByText(/Não representa probabilidade/)).toBeTruthy();
 });
@@ -47,7 +47,7 @@ it("recolhe a incidência por padrão e permite exibir e esconder sem perder a e
  expect(screen.queryByRole("link")).toBeNull();
  expect(document.getElementById(button.getAttribute("aria-controls")!)?.hidden).toBe(true);
  fireEvent.click(button);
- expect(screen.getByText(/30% das provas \\(3\\/10 provas\\)/)).toBeTruthy();
+ expect(screen.getByText(/30% das provas [(]3.10 provas[)]/)).toBeTruthy();
 });
 
 it("mostra percentual recolhido e distingue os dados simulados da validação",async()=>{
