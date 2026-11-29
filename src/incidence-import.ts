@@ -3,7 +3,7 @@ import { safeUrl } from "./domain";
 import type { ContestDocument } from "./contest-schema";
 import type { Incidence } from "./productivity-data";
 
-export const incidenceBatchContract = 'incidence_batch 1.0: objeto com exatamente schema_version:"1.0", type:"incidence_batch", contest_id (ID externo exato do edital), board (banca exata do edital), measure ("exams" ou "questions"), period_start e period_end (AAAA-MM-DD), sample (inteiro de 1 a 1000000), entries e unavailable. entries contém objetos com exatamente item (ID externo exato de topic/subtopic), occurrences (inteiro de 0 a sample) e source_url (HTTPS verificada, até 2000 caracteres). unavailable contém item e reason (texto de 1 a 180 caracteres) para assuntos sem evidência. Não envie percentuais, nomes como IDs, UUIDs, campos extras, texto antes/depois ou cercas Markdown. Até 1500 assuntos e 512 KiB. Ausência de evidência não é ocorrência zero. A amostra, unidade e período são comuns ao lote.';
+export const incidenceBatchContract = 'incidence_batch 1.0: objeto com exatamente schema_version:"1.0", type:"incidence_batch", contest_id (ID externo exato do edital), board (banca exata do edital), measure ("exams" ou "questions"), period_start e period_end (AAAA-MM-DD), sample (inteiro de 1 a 1000000), entries e unavailable. entries contém objetos com exatamente item (ID externo exato de topic/subtopic), occurrences (inteiro de 0 a sample) e source_url (HTTPS verificada, até 2000 caracteres). unavailable contém item e reason (texto de 1 a 180 caracteres) para assuntos sem evidência. Não envie percentuais, nomes como IDs, UUIDs, campos extras, texto antes/depois ou cercas Markdown. Até 1500 assuntos e 512 KiB. Ausência de evidência não é ocorrência zero. A amostra, unidade e período são comuns ao lote. Este lote substitui toda a incidência da banca no concurso: assuntos omitidos ou em unavailable perdem a evidência anterior. Envie a cobertura completa e revise as remoções na prévia.';
 export type IncidenceBatch = { schema_version:"1.0"; type:"incidence_batch"; contest_id:string; board:string; measure:"exams"|"questions"; period_start:string; period_end:string; sample:number; entries:{item:string;occurrences:number;source_url:string}[]; unavailable:{item:string;reason:string}[] };
 export type IncidenceImportContext = { target:string; doc:ContestDocument; itemMap:Record<string,string>; expected:Incidence[] };
 export type IncidenceImportRow = { item:string; name:string; path:string; status:string; error:boolean; value?:Incidence };
@@ -68,7 +68,7 @@ export function previewIncidenceBatch(raw:string,context:IncidenceImportContext)
    seen.add(item);
    if(kind==="unavailable") {
     const reason=text(e.reason,path+".reason");
-    rows.push({item,name:topic.name,path,status:"Sem evidência · "+reason+" · registro anterior preservado",error:false});
+    rows.push({item,name:topic.name,path,status:"Sem evidência · "+reason+" · evidência anterior será removida",error:false});
     return;
    }
    const occurrences=integer(e.occurrences,path+".occurrences",sample);
@@ -81,5 +81,9 @@ export function previewIncidenceBatch(raw:string,context:IncidenceImportContext)
   } catch(error) { rows.push({item,name:eligible.find(x=>x.id===item)?.name??"Assunto inválido",path,status:(error as Error).message,error:true}); }
  });
  const missing=eligible.filter(x=>!seen.has(x.id)).map(x=>({item:x.id,name:x.name}));
- return {batch:input as unknown as IncidenceBatch,rows,missing,valid:rows.every(x=>!x.error)&&rows.some(x=>x.value),changes:rows.filter(x=>x.value&&!x.status.startsWith("Duplicata")).length};
+ const incoming = new Set(rows.flatMap(row => row.value ? [row.value.topic_id] : []));
+ const removals = context.expected.filter(row => row.board === board && !incoming.has(row.topic_id));
+ const changes = rows.filter(x=>x.value&&!x.status.startsWith("Duplicata")).length + removals.length;
+ return {batch:input as unknown as IncidenceBatch,rows,missing,removals,
+  valid:rows.length>0 && rows.every(x=>!x.error) && (rows.some(x=>x.value)||removals.length>0),changes};
 }
