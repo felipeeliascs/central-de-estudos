@@ -49,3 +49,12 @@ it("recolhe a incidência por padrão e permite exibir e esconder sem perder a e
  fireEvent.click(button);
  expect(screen.getByText(/30% das provas/)).toBeTruthy();
 });
+
+it("mostra percentual recolhido e distingue os dados simulados da validação",async()=>{
+ read.mockResolvedValue([{topic_id:"t",board:"VUNESP",sample:2,occurrences:1,source_url:"https://github.com/felipeeliascs/central-de-estudos/blob/main/tests/fixtures/prompt-audit-corpus.json",period_start:"2026-11-27",period_end:"2026-11-28",measure:"exams"}]);
+ render(<SyllabusIncidence nodes={nodes} root="t" user="a" demo={false}/>);
+ await screen.findByRole("button",{name:/simulação: maior incidência 50% das provas/});
+ fireEvent.click(screen.getByRole("button",{name:/Incidência histórica/}));
+ expect(await screen.findByText("50%",{exact:true})).toBeTruthy();
+ expect(screen.getByText(/Simulação — frequência observada em provas/)).toBeTruthy();
+});
