@@ -44,3 +44,21 @@ it("não agenda na data da prova ou depois dela",()=>{
   expect(week.sessions).toHaveLength(0);
   expect(week.warnings.join(" ")).toContain("data da prova");
 });
+
+it("ordena cadeias de pré-requisitos antes do dependente com maior incidência",()=>{
+ const chain=[topic("base-a"),topic("base-b"),topic("alto"),topic("medio")];
+ const next:TrailConfig={...config,measure:"exams",topics:chain.map(t=>({topic_id:t.id,requires:t.id==="alto"?["base-b"]:t.id==="base-b"?["base-a"]:[],minutes:20,estimated_priority:"medium"}))};
+ const rows=chain.map(t=>({...evidence[0],topic_id:t.id,measure:"exams" as const,occurrences:t.id==="alto"?9:t.id==="medio"?6:1}));
+ const week=buildTrailWeek(chain,next,rows,"Banca","2026-11-23",[],"2026-11-23");
+ expect(week.sessions.map(s=>s.topic_id)).toEqual(["base-a","base-b","alto","medio"]);
+ expect(week.sessions[0].reason).toContain("10%");
+ expect(week.sessions[2].reason).toContain("90%");
+ const changed=rows.map(r=>r.topic_id==="medio"?{...r,occurrences:10}:r);
+ expect(buildTrailWeek(chain,next,changed,"Banca","2026-11-23",[],"2026-11-23").sessions[0].topic_id).toBe("medio");
+});
+it("não antecipa pré-requisito por um dependente já concluído",()=>{
+ const completed=topics.map(t=>({...t,progress:t.id==="avancado"?1:0}));
+ const rows=[...evidence,{...evidence[0],topic_id:"outro",occurrences:6}];
+ const week=buildTrailWeek(completed,config,rows,"Banca","2026-11-23",[],"2026-11-23");
+ expect(week.sessions.map(s=>s.topic_id)).toEqual(["outro","base"]);
+});
