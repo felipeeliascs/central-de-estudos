@@ -313,9 +313,9 @@ try {
       if(page.startsWith("study&")) {
         await evaluate("[...document.querySelectorAll('[role=tab]')].find(b=>b.textContent==='Bibliografia').click()");
         await until("document.querySelectorAll('.material-card').length===75");
-        await until("document.querySelector('[aria-label=\\"Incidência histórica\\"] .collapsible-meta')?.textContent.includes('50% das provas')");
-        assert.equal(await evaluate("document.querySelector('[aria-label=\\"Incidência histórica\\"] .collapsible-meta').textContent.includes('simulação')"),true);
-        await evaluate("document.querySelector('[aria-label=\\"Incidência histórica\\"] .collapsible-trigger').click()");
+        await until("document.querySelector('.collapsible-section .collapsible-meta')?.textContent.includes('50% das provas')");
+        assert.equal(await evaluate("document.querySelector('.collapsible-section .collapsible-meta').textContent.includes('simulação')"),true);
+        await evaluate("document.querySelector('.collapsible-section .collapsible-trigger').click()");
         await until("document.querySelector('.incidence-rate strong')?.textContent==='50%'");
         assert.equal(await evaluate("document.querySelector('.incidence-rate').textContent.includes('Simulação')"),true);
         assert.equal(await evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth"),true,"Incidência percentual: overflow em "+width);
