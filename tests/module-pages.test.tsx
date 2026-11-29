@@ -15,6 +15,8 @@ it("abre os quatro módulos na mesma main e mantém o menu acessível", async ()
   const user = userEvent.setup();
   render(<App />);
   await screen.findByRole("heading", { name: "Plano de hoje" });
+  expect(screen.queryByRole("navigation", { name: "Concursos, disciplinas e assuntos" })).toBeNull();
+  expect(screen.queryByRole("textbox", { name: "Buscar na hierarquia" })).toBeNull();
   const main = screen.getByRole("main");
   const nav = within(screen.getByRole("navigation", { name: "Módulos principais" }));
   for (const [menu, title] of [
