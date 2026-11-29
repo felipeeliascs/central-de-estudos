@@ -1868,3 +1868,7 @@ dialog[open] { display: flex; flex-direction: column; }
  .json-edit-table th small:first-of-type { -webkit-line-clamp:2; }
  .json-edit-table tr { margin-bottom:.75rem; }
 }
+
+.incidence-rate { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 6px 0; }
+.incidence-rate > strong { color: var(--accent); font-size: 1.5rem; }
+.incidence-rate > span { font-size: .85rem; }
