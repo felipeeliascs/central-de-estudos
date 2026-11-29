@@ -40,3 +40,18 @@ it("preserva lacunas sem convertê-las em zero, limita texto e bloqueia arquivad
  const archived={...incidenceContext,doc:{...incidenceContext.doc,items:incidenceContext.doc.items.map(x=>({...x,archived:x.id==="disciplina"}))}};
  expect(previewIncidenceBatch(JSON.stringify(incidenceBatch),archived).valid).toBe(false);
 });
+
+it("substitui o conjunto da banca e contabiliza remoções por omissão ou lacuna",()=>{
+ const first=preview(incidenceBatch);
+ const expected=first.rows.flatMap(row=>row.value?[row.value]:[]);
+ const other={...expected[0],board:"Outra banca"};
+ const result=previewIncidenceBatch(JSON.stringify({...incidenceBatch,entries:[incidenceBatch.entries[0]],unavailable:[{item:incidenceBatch.entries[1].item,reason:"Sem fonte no novo corpus"}]}),{...incidenceContext,expected:[...expected,other]});
+ expect(result.removals).toHaveLength(30);
+ expect(result.changes).toBe(30);
+ expect(result.removals.every(row=>row.board===incidenceBatch.board)).toBe(true);
+ expect(result.rows[1].status).toContain("será removida");
+ const cleared=previewIncidenceBatch(JSON.stringify({...incidenceBatch,entries:[],unavailable:[{item:incidenceBatch.entries[0].item,reason:"Sem fonte"}]}),{...incidenceContext,expected});
+ expect(cleared.valid).toBe(true);
+ expect(cleared.changes).toBe(31);
+ expect(preview({...incidenceBatch,entries:[],unavailable:[]}).valid).toBe(false);
+});
