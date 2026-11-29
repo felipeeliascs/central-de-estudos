@@ -19,7 +19,6 @@ import {
   Menu,
   Pencil,
   Plus,
-  Search,
   Share2,
   Trash2,
   Video,
@@ -265,7 +264,6 @@ function Workspace({
   const [members, setMembers] = useState<Member[]>([]);
   const [selected, setSelected] = useState(() => readRoute().item);
   const [section, setSection] = useState<Section>("Videoaulas");
-  const [search, setSearch] = useState("");
   const [busy, setBusy] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -476,43 +474,6 @@ function Workspace({
       setError((e as Error).message);
     }
   }
-  function tree(parent: string | null, depth = 0): React.ReactNode {
-    return data.nodes
-      .filter((n) => n.parent_id === parent)
-      .sort((a, b) => a.position - b.position || a.id.localeCompare(b.id))
-      .map((n) => {
-        const matches =
-          !search ||
-          [n, ...descendants(data.nodes, n.id)].some((x) =>
-            x.name.toLocaleLowerCase().includes(search.toLocaleLowerCase()),
-          );
-        if (!matches) return null;
-        return (
-          <li key={n.id}>
-            <button
-              className={`tree-node ${selected === n.id ? "selected" : ""}`}
-              style={{ paddingLeft: 12 + depth * 14 }}
-              onClick={() => navigate(n.id)}
-            >
-              {n.kind === "contest" ? (
-                <FolderOpen size={17} />
-              ) : n.kind === "discipline" ? (
-                <BookOpen size={16} />
-              ) : (
-                <span className="tree-dot" />
-              )}
-              <span>{n.name}</span>
-              {n.kind === "topic" && (
-                <small>
-                  {progress(data.nodes, data.checks, n.id, repo.user).percent}%
-                </small>
-              )}
-            </button>
-            <ul>{tree(n.id, depth + 1)}</ul>
-          </li>
-        );
-      });
-  }
   function renderChildOverview(title: string) {
     return (
                   <section className="overview" aria-label={title}>
@@ -687,40 +648,6 @@ function Workspace({
                 </button>
               );
             })}
-          </nav>
-          <div className="sidebar-label syllabus-label">
-            MEUS CONCURSOS
-            {repo.demo ? (
-              <button
-                className="icon"
-                onClick={() => setNodeForm({})}
-                aria-label="Adicionar concurso"
-              >
-                <Plus size={17} />
-              </button>
-            ) : (
-              <button
-                className="text-button"
-                onClick={() => void openCatalog()}
-              >
-                Ver catálogo
-              </button>
-            )}
-          </div>
-          <label className="search">
-            <Search size={16} />
-            <input
-              aria-label="Buscar na hierarquia"
-              placeholder="Buscar no edital"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-          </label>
-          <nav aria-label="Concursos, disciplinas e assuntos">
-            <ul className="tree">{tree(null)}</ul>
-            {!loading && !data.nodes.length && (
-              <p className="muted">Adicione seu primeiro concurso.</p>
-            )}
           </nav>
           <div className="sidebar-footer">
             <div className="avatar">{repo.demo ? "D" : "E"}</div>
