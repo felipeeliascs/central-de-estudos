@@ -467,3 +467,15 @@ Evidências, distinção entre conteúdo fictício e real, efeitos na conta admi
 - [x] Repetir envio por arquivo JSON real: leitura confirmada e prévia com 2 assuntos, 0 alterações e 0 erros. Colagem também confirmada. Storage de PDFs/fotos não foi homologado por esse teste.
 
 O objetivo reafirmado pelo usuário é auditar os 15 prompts e seus contratos/importadores. Não ampliar artificialmente a quantidade de conteúdo, nem converter o corpus fictício em incidência real.
+
+
+## 29/11/2026 — Preenchimento da cópia VALIDAÇÃO RESTRITA
+
+- [x] Preparar e importar pela interface 175 lotes com seis seções de materiais e uma videoaula selecionada por conteúdo (107 URLs únicas).
+- [x] Preencher anotações nos 175 conteúdos, preservando uma anotação anterior.
+- [x] Importar cinco novas questões e cinco novos flashcards; reconhecer cinco questões duplicadas na repetição da prévia.
+- [x] Arquivar de forma reversível os dois baralhos QA anteriores e preservar questões, tentativa e progresso anteriores.
+- [x] Acrescentar testes pelos parsers reais e registrar decisões, limites e evidências em [RELATORIO-PREENCHIMENTO-QA.md](RELATORIO-PREENCHIMENTO-QA.md).
+- [ ] Melhorar desempenho da Biblioteca com acervos grandes e renderizar seletores de vínculo apenas quando necessários.
+- [ ] Avaliar proteção contra criação acidental de baralhos duplicados na reimportação.
+- [ ] Rever pedagogicamente as videoaulas, aprofundar as sínteses e fornecer corpus real para incidência histórica.
