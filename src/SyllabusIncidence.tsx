@@ -23,11 +23,13 @@ export function SyllabusIncidence({ nodes, root, user, demo }: { nodes: Node[]; 
     const matches = (rows ?? []).filter(r => ids.has(r.topic_id) && r.measure === measure && incidencePercentage(r) !== null);
     if (!matches.length) return [];
     const highest = matches.reduce((a,b) => incidencePercentage(a)! >= incidencePercentage(b)! ? a : b);
-    return [(simulatedIncidence(highest) ? "simulação: " : "") +
+    return [{ percent: incidencePercentLabel(highest), detail: (simulatedIncidence(highest) ? "simulação: " : "") +
       "maior incidência " + incidencePercentLabel(highest) +
-      " das " + (measure === "exams" ? "provas" : "questões") + " · " + highest.board];
+      " das " + (measure === "exams" ? "provas" : "questões") + " · " + highest.board }];
   });
-  return <CollapsibleSection title="Incidência histórica" description="Consulte a frequência documentada dos assuntos deste edital." meta={[`${topics.length} ${topics.length === 1 ? "assunto" : "assuntos"}`, ...summaries].join(" · ")} icon={<ChartNoAxesCombined size={21} />}>
+  return <CollapsibleSection compact title="Incidência Histórica" description="" meta={summaries[0]?.percent ?? "—"} icon={<ChartNoAxesCombined size={21} />}>
+    <p>Consulte a frequência documentada dos assuntos deste edital.</p>
+    <p>{[`${topics.length} ${topics.length === 1 ? "assunto" : "assuntos"}`, ...summaries.map(summary => summary.detail)].join(" · ")}</p>
     <p>Frequência observada na amostra documentada. Não representa probabilidade da próxima prova. A prioridade estimada do planejamento é separada.</p>
     {error ? <p role="alert">Não foi possível consultar incidência. Tente recarregar os dados.</p> : rows === null ?
       <p role="status">Consultando incidência…</p> : <ul className="incidence-cards">{topics.map(topic => {

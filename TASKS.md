@@ -486,5 +486,12 @@ O objetivo reafirmado pelo usuário é auditar os 15 prompts e seus contratos/im
 - [x] Priorizar maior incidência com antecipação de cadeias de pré-requisitos, sem transferir percentuais e sem elevar urgência por dependentes concluídos.
 - [x] Preparar substituição completa por concurso+banca, com prévia de remoções, atomicidade, concorrência e valores anteriores no recibo de auditoria.
 - [x] Acrescentar testes de percentuais, reimportação, dependências, lacunas, permissões e preservação de notas.
-- [ ] Após autorização: aplicar migração 019, incorporar e publicar. Nenhuma alteração de incidência em produção foi feita nesta tarefa.
+- [x] Após autorização: migração 019 aplicada, PRs #11/#12 incorporados e publicação concluída na execução 230. Nenhuma alteração de incidência em produção foi feita nesta tarefa.
 - Detalhes e limites em [INCIDENCIA-JSON.md](INCIDENCIA-JSON.md). Validação executada no GitHub Actions do PR.
+
+## 29/11/2026 — Cabeçalho compacto de incidência
+
+- [x] Mostrar apenas “Incidência Histórica”, percentual e Exibir/Esconder na mesma linha.
+- [x] Mover descrição, quantidade, unidade, banca e indicação de simulação para o conteúdo expandido.
+- [x] Preservar fontes, amostras, ausência de dados e identificação de simulação nos detalhes. O cabeçalho resume o maior percentual de provas disponível; na ausência, usa questões, sem misturar denominadores.
+- Validação: lint, testes, build e alinhamento responsivo no GitHub Actions do PR. Sem migrações.

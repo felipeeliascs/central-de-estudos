@@ -8,7 +8,7 @@ const nodes: Node[] = [{ id: "t", parent_id: null, kind: "topic", name: "Assunto
 afterEach(cleanup);
 const show = () => {
  const result=render(<SyllabusIncidence nodes={nodes} root="t" user="a" demo={false} />);
- fireEvent.click(screen.getByRole("button",{name:/Incidência histórica/}));
+ fireEvent.click(screen.getByRole("button",{name:/Incidência Histórica/}));
  return result;
 };
 it("mostra ausência de evidência para assunto sem amostra", async () => {
@@ -36,7 +36,7 @@ it("diferencia falha de consulta de ausência de dados", async () => {
 it("recolhe a incidência por padrão e permite exibir e esconder sem perder a evidência",async()=>{
  read.mockResolvedValue([{topic_id:"t",board:"Banca",sample:10,occurrences:3,source_url:"https://example.org/provas",period_start:"2020-01-01",period_end:"2025-12-31",measure:"exams"}]);
  render(<SyllabusIncidence nodes={nodes} root="t" user="a" demo={false}/>);
- const button=screen.getByRole("button",{name:/Incidência histórica/});
+ const button=screen.getByRole("button",{name:/Incidência Histórica/});
  expect(button.getAttribute("aria-expanded")).toBe("false");
  expect(screen.queryByRole("link")).toBeNull();
  fireEvent.click(button);
@@ -53,8 +53,11 @@ it("recolhe a incidência por padrão e permite exibir e esconder sem perder a e
 it("mostra percentual recolhido e distingue os dados simulados da validação",async()=>{
  read.mockResolvedValue([{topic_id:"t",board:"VUNESP",sample:2,occurrences:1,source_url:"https://github.com/felipeeliascs/central-de-estudos/blob/main/tests/fixtures/prompt-audit-corpus.json",period_start:"2026-11-27",period_end:"2026-11-28",measure:"exams"}]);
  render(<SyllabusIncidence nodes={nodes} root="t" user="a" demo={false}/>);
- await screen.findByRole("button",{name:/simulação: maior incidência 50% das provas/});
- fireEvent.click(screen.getByRole("button",{name:/Incidência histórica/}));
- expect(await screen.findByText("50%",{exact:true})).toBeTruthy();
+ const heading = await screen.findByRole("button",{name:"Incidência Histórica 50% Exibir"});
+ expect(heading.textContent).toBe("Incidência Histórica50%Exibir");
+ expect(heading.querySelector(".collapsible-description")).toBeNull();
+ fireEvent.click(screen.getByRole("button",{name:/Incidência Histórica/}));
+ expect(screen.getAllByText("50%",{exact:true})).toHaveLength(2);
+ expect(screen.getByText(/simulação: maior incidência 50% das provas/)).toBeTruthy();
  expect(screen.getByText(/Simulação — frequência observada em provas/)).toBeTruthy();
 });
