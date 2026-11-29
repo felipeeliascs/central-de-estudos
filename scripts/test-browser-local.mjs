@@ -313,8 +313,9 @@ try {
       if(page.startsWith("study&")) {
         await evaluate("[...document.querySelectorAll('[role=tab]')].find(b=>b.textContent==='Bibliografia').click()");
         await until("document.querySelectorAll('.material-card').length===75");
-        await until("document.querySelector('.collapsible-section .collapsible-meta')?.textContent.includes('50% das provas')");
-        assert.equal(await evaluate("document.querySelector('.collapsible-section .collapsible-meta').textContent.includes('simulação')"),true);
+        await until("document.querySelector('.collapsible-section .collapsible-meta')?.textContent==='50%'");
+        assert.equal(await evaluate("[...document.querySelectorAll('.collapsible-compact .collapsible-title,.collapsible-compact .collapsible-meta,.collapsible-compact .collapsible-action')].map(e=>e.textContent).join(' ')"),"Incidência Histórica 50% Exibir");
+        assert.equal(await evaluate("(()=>{const els=[...document.querySelectorAll('.collapsible-compact .collapsible-title,.collapsible-compact .collapsible-meta,.collapsible-compact .collapsible-action')];return els.length===3&&Math.max(...els.map(e=>e.getBoundingClientRect().top))<Math.min(...els.map(e=>e.getBoundingClientRect().bottom))})()"),true,"Cabeçalho na mesma linha em "+width);
         await evaluate("document.querySelector('.collapsible-section .collapsible-trigger').click()");
         await until("document.querySelector('.incidence-rate strong')?.textContent==='50%'");
         assert.equal(await evaluate("document.querySelector('.incidence-rate').textContent.includes('Simulação')"),true);
