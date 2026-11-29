@@ -77,3 +77,14 @@ O usuário confirmou a cópia [VALIDAÇÃO RESTRITA] como destino e esclareceu q
 - Cada evidência acima atualiza as pendências históricas anteriores deste relatório. Upload de JSON confirmado não equivale a homologar o Storage de PDFs/fotos nem o isolamento entre duas contas.
 
 As duas incidências continuam fictícias e restritas ao QA. Não são uma estimativa histórica oficial da VUNESP.
+
+
+## Cobertura reproduzível por modelo
+
+`tests/prompt-results.test.ts` executa um caso para cada um dos 15 modelos publicados. São respostas sintéticas explicitamente identificadas, produzidas para verificar os contratos; não são uma garantia de como outro modelo externo responderá.
+
+Os 13 modelos estruturados percorrem seu parser/prévia correspondente, versão UTF-8/BOM com CRLF e rejeição de chaves repetidas/JSON concatenado. Edital e retificação preservam os IDs e recursos de origem; vídeo verifica vínculo; os quatro modelos da Biblioteca validam seção e corpo com aspas/quebras; cartões e erros validam baralho; questões e simulado validam UUIDs e quantidades; incidência valida numerador, denominador e lacuna; trilha valida UUID e dependências. Os dois modelos textuais são verificados como tais e não são enviados indevidamente a um importador.
+
+Na interface de produção foram novamente observados os 15 modelos v2 e copiados 11 modelos que não dependem do JSON integral no formulário, incluindo o contexto fictício de desempenho. O edital QA atual foi exportado pela própria aplicação (versão 2, 179 itens, 77 recursos). Os quatro fluxos que exigem o documento existente têm a evidência integrada anterior descrita na matriz, e cobertura de contratos na nuvem; não se afirma que foram novamente executados numa IA externa nesta etapa.
+
+Os testes não demonstram perfeição de todo possível JSON futuro. Seu objetivo é tornar os erros conhecidos reproduzíveis e bloquear entradas ambíguas sem gravação silenciosa.
