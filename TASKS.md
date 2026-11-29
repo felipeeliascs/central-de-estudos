@@ -464,6 +464,6 @@ Evidências, distinção entre conteúdo fictício e real, efeitos na conta admi
 - [x] Reutilizar os cartões existentes para exibir subassuntos e acrescentar regressão da jornada pai → mapa → pai → vídeo.
 - [x] PR #8 incorporado e publicado com autorização; Actions #145 aprovado. Importação positiva de incidência confirmada na cópia restrita; repetição retornou zero alterações e duplicatas preservadas.
 - [ ] Concluir a verificação desta correção em nuvem e no navegador publicado. A autorização atual é trabalhar na produção, mantendo o destino [VALIDAÇÃO RESTRITA].
-- [ ] Repetir envio por arquivo real; colagem foi confirmada. Não apresentar essa lacuna como validada.
+- [x] Repetir envio por arquivo JSON real: leitura confirmada e prévia com 2 assuntos, 0 alterações e 0 erros. Colagem também confirmada. Storage de PDFs/fotos não foi homologado por esse teste.
 
 O objetivo reafirmado pelo usuário é auditar os 15 prompts e seus contratos/importadores. Não ampliar artificialmente a quantidade de conteúdo, nem converter o corpus fictício em incidência real.
