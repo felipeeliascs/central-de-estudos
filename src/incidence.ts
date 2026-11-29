@@ -15,3 +15,10 @@ export function incidenceSummary(value: Incidence): string | null {
     "% das " + unit + " (" + value.occurrences + "/" + value.sample + " " + unit + ") · " +
     value.board + " · " + value.period_start + " a " + value.period_end;
 }
+
+export function incidencePercentage(value: Incidence): number | null {
+  return incidenceSummary(value) ? 100 * value.occurrences / value.sample : null;
+}
+export function simulatedIncidence(value: Incidence): boolean {
+  return /\/tests\/fixtures\/prompt-audit-corpus\.json(?:[?#]|$)/.test(value.source_url);
+}
