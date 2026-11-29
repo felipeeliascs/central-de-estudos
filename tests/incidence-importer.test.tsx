@@ -24,10 +24,10 @@ it.each(["arquivo","colagem"])("prévia com 31 vínculos e confirmação após r
  await screen.findByText(/31 assuntos declarados/);
  const confirm=screen.getByRole("button",{name:"Confirmar e salvar incidência"}) as HTMLButtonElement;
  expect(confirm.disabled).toBe(true);
- expect(rpc.mock.calls.some(c=>c[0]==="study_apply_incidence_batch")).toBe(false);
+ expect(rpc.mock.calls.some(c=>c[0]==="study_replace_incidence_batch")).toBe(false);
  await user.click(screen.getByRole("checkbox")); await user.click(confirm);
  await screen.findByText(/Incidência importada: 31/);
- expect(rpc).toHaveBeenCalledWith("study_apply_incidence_batch",expect.objectContaining({target:"root",batch:incidenceBatch,expected_incidence:[]}));
+ expect(rpc).toHaveBeenCalledWith("study_replace_incidence_batch",expect.objectContaining({target:"root",batch:incidenceBatch,expected_incidence:[]}));
  expect(saved).toHaveBeenCalledOnce();
 });
 it("mantém texto inválido e destaca índice do erro sem salvar parcialmente",async()=>{
@@ -46,5 +46,5 @@ it("mantém texto inválido e destaca índice do erro sem salvar parcialmente",a
  expect((screen.getByRole("button",{name:"Confirmar e salvar incidência"}) as HTMLButtonElement).disabled).toBe(true);
  await user.click(screen.getByRole("button",{name:"Voltar e corrigir JSON"}));
  expect((screen.getByLabelText("Ou cole o JSON de incidência") as HTMLTextAreaElement).value).toBe(JSON.stringify(bad));
- expect(rpc.mock.calls.some(c=>c[0]==="study_apply_incidence_batch")).toBe(false);
+ expect(rpc.mock.calls.some(c=>c[0]==="study_replace_incidence_batch")).toBe(false);
 });
