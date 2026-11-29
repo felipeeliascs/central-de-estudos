@@ -8,7 +8,7 @@ export function CollapsibleSection({ title, description, meta, icon, children, s
   const [open, setOpen] = useState(() => { try { return !!storageKey && localStorage.getItem(storageKey) === "open"; } catch { return false; } });
   return <section className={`collapsible-section${compact ? " collapsible-compact" : ""}`} aria-label={title}>
     <h2 className="collapsible-heading">
-      <button type="button" className="collapsible-trigger" aria-expanded={open} aria-controls={id} onClick={() => setOpen(value => { const next=!value; try { if(storageKey) localStorage.setItem(storageKey,next?"open":"closed"); } catch { /* Access remains usable when storage is unavailable. */ } return next; })}>
+      <button type="button" className="collapsible-trigger" aria-label={compact ? `${title} ${meta ?? ""} ${open ? "Esconder" : "Exibir"}` : undefined} aria-expanded={open} aria-controls={id} onClick={() => setOpen(value => { const next=!value; try { if(storageKey) localStorage.setItem(storageKey,next?"open":"closed"); } catch { /* Access remains usable when storage is unavailable. */ } return next; })}>
         {!compact && <span className="collapsible-icon" aria-hidden="true">{icon}</span>}
         <span className="collapsible-copy"><span className="collapsible-title">{title}</span>{!compact && <span className="collapsible-description">{description}</span>}</span>
         {meta && <span className="collapsible-meta">{meta}</span>}
