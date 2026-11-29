@@ -132,6 +132,7 @@ it("cadastra um concurso com disciplina, assunto e subassunto", async () => {
   await screen.findByRole("heading", {
     name: "Direitos e garantias fundamentais",
   });
+  await user.click(within(screen.getByRole("navigation", { name: "Módulos principais" })).getByRole("button", { name: "Meus concursos" }));
   await user.click(screen.getByRole("button", { name: "Adicionar concurso" }));
   let dialog = screen.getByRole("dialog");
   await user.type(
@@ -140,7 +141,7 @@ it("cadastra um concurso com disciplina, assunto e subassunto", async () => {
   );
   await user.click(within(dialog).getByRole("button", { name: "Salvar" }));
   await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
-  await user.click(screen.getByRole("button", { name: "Meu concurso" }));
+  await user.click(screen.getByRole("button", { name: "Estudar Meu concurso" }));
   for (const [button, label, name] of [
     ["Disciplina", "Nome da disciplina", "Matemática"],
     ["Assunto", "Nome do assunto", "Álgebra"],
@@ -152,7 +153,7 @@ it("cadastra um concurso com disciplina, assunto e subassunto", async () => {
     await user.click(within(dialog).getByRole("button", { name: "Salvar" }));
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
     await user.click(
-      within(screen.getByRole("navigation", { name: "Concursos, disciplinas e assuntos" })).getByRole("button", {
+      within(screen.getByRole("main")).getByRole("button", {
         name: new RegExp(`^${name}`),
       }),
     );
