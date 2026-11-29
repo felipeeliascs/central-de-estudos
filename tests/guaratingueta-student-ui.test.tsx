@@ -113,7 +113,7 @@ it("navega do assunto pai aos subassuntos e encontra mapa e vídeo importados", 
  await user.click(screen.getByRole("tab",{name:"Mapas mentais"}));
  expect(screen.getByRole("heading",{name:"QA mapa acessível"})).toBeTruthy();
  expect(location.search).toContain(legislation.id);
- await user.click(screen.getByRole("link",{name:parent.name,exact:true}));
+ await user.click(screen.getByRole("link",{name:parent.name}));
  const returned=await screen.findByRole("region",{name:"Subassuntos para estudar"});
  await user.click(within(returned).getByRole("button",{name:/Gestão democrática e participação/}));
  await user.click(screen.getByRole("tab",{name:"Videoaulas"}));
