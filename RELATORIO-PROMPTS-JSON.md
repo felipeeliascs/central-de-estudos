@@ -63,3 +63,28 @@ Antes de declarar a jornada integral concluída, faltam:
 - revisar a cópia QA e seus indicadores antes de decidir o que arquivar. Não remover registros de produção automaticamente.
 
 A correção de prompts e a validação estrita reduzem erros conhecidos, mas não garantem a qualidade ou conformidade de todas as futuras respostas de IA. Dados históricos sem fonte suficiente continuam como “Sem dados de incidência”.
+
+
+## Atualização posterior à publicação — produção restrita
+
+O usuário confirmou a cópia [VALIDAÇÃO RESTRITA] como destino e esclareceu que a meta é validar os prompts, JSON e todos os fluxos de importação, não montar um curso completo.
+
+- PR #8 incorporado e publicação manual #145 aprovada, com 182 testes.
+- Incidência positiva confirmada no navegador: 2 registros alterados. Repetição: 0 alterações e 0 erros; duas duplicatas preservadas.
+- Envio por arquivo real `.json` confirmado nesta etapa, inclusive leitura UTF-8/BOM e prévia com os mesmos 2 assuntos, 0 alterações e 0 erros. O arquivo contém somente o corpus fictício já descrito; nenhuma nova gravação foi necessária.
+- Mapa textual reencontrado em Legislação → Mapas mentais; incidências localizadas em Legislação/Pontuação.
+- Identificado problema de navegação: o assunto pai não mostrava seus subassuntos na área principal. A correção reutiliza os cartões existentes e acrescenta regressão de acesso ao mapa e vídeo.
+- Cada evidência acima atualiza as pendências históricas anteriores deste relatório. Upload de JSON confirmado não equivale a homologar o Storage de PDFs/fotos nem o isolamento entre duas contas.
+
+As duas incidências continuam fictícias e restritas ao QA. Não são uma estimativa histórica oficial da VUNESP.
+
+
+## Cobertura reproduzível por modelo
+
+`tests/prompt-results.test.ts` executa um caso para cada um dos 15 modelos publicados. São respostas sintéticas explicitamente identificadas, produzidas para verificar os contratos; não são uma garantia de como outro modelo externo responderá.
+
+Os 13 modelos estruturados percorrem seu parser/prévia correspondente, versão UTF-8/BOM com CRLF e rejeição de chaves repetidas/JSON concatenado. Edital e retificação preservam os IDs e recursos de origem; vídeo verifica vínculo; os quatro modelos da Biblioteca validam seção e corpo com aspas/quebras; cartões e erros validam baralho; questões e simulado validam UUIDs e quantidades; incidência valida numerador, denominador e lacuna; trilha valida UUID e dependências. Os dois modelos textuais são verificados como tais e não são enviados indevidamente a um importador.
+
+Na interface de produção foram novamente observados e copiados **todos os 15 modelos v2**, sem saídas vazias nem bloqueio de contexto. Nos quatro modelos que exigem o documento existente, foi usado um contexto semanticamente conferido contra a exportação atual: ID QA, versão 2, 179 itens e 77 recursos. O contexto foi reconstruído a partir do exemplo público do repositório e das duas adições identificadas na exportação; não se leu estado oculto da aplicação. Retificação, vídeos, incidência JSON e simulado produziram respectivamente 81.298, 100.474, 27.400 e 112.904 caracteres no contexto desse teste. O simulado preservou os UUIDs de todas as disciplinas e a orientação de lotes. A cópia dos prompts foi conferida após a confirmação assíncrona do aplicativo. As respostas de teste e os resultados dos importadores são evidências distintas; copiar um prompt não comprova por si só uma importação nem o comportamento de uma IA externa.
+
+Os testes não demonstram perfeição de todo possível JSON futuro. Seu objetivo é tornar os erros conhecidos reproduzíveis e bloquear entradas ambíguas sem gravação silenciosa.

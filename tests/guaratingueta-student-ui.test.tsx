@@ -94,3 +94,29 @@ it("registra sessão e resultado externo no desempenho e gera trilha sem incidê
  const stored=JSON.parse(localStorage.getItem("central-trail:"+demoUser+":"+uuid(1))!);
  expect(stored.state.weeks[0].sessions.length).toBeGreaterThan(0);
 },20000);
+
+it("navega do assunto pai aos subassuntos e encontra mapa e vídeo importados", async () => {
+ const user=userEvent.setup(); const data=snapshot();
+ const legislation=data.nodes.find(n=>n.catalog_key==="ce-01")!;
+ const management=data.nodes.find(n=>n.catalog_key==="ce-03")!;
+ const parent=data.nodes.find(n=>n.id===legislation.parent_id)!;
+ const template=data.materials[0];
+ data.materials.push(
+  {...template,id:uuid(9801),topic_id:legislation.id,title:"QA mapa acessível",section:"Mapas mentais",kind:"text",body:"Mapa textual do teste",url:"",catalog_managed:false},
+  {...template,id:uuid(9802),topic_id:management.id,title:"QA vídeo acessível",section:"Videoaulas",kind:"youtube",body:"Aula do teste",url:"https://www.youtube.com/watch?v=abcdefghijk",catalog_managed:false},
+ );
+ localStorage.setItem("central-estudos-demo-v1",JSON.stringify(data));
+ history.replaceState(null,"","/?page=study&item="+parent.id);
+ render(<App/>);
+ const nav=await screen.findByRole("region",{name:"Subassuntos para estudar"});
+ await user.click(within(nav).getByRole("button",{name:/Legislação/}));
+ await user.click(screen.getByRole("tab",{name:"Mapas mentais"}));
+ expect(screen.getByRole("heading",{name:"QA mapa acessível"})).toBeTruthy();
+ expect(location.search).toContain(legislation.id);
+ await user.click(screen.getByRole("link",{name:parent.name}));
+ const returned=await screen.findByRole("region",{name:"Subassuntos para estudar"});
+ await user.click(within(returned).getByRole("button",{name:/Gestão democrática e participação/}));
+ await user.click(screen.getByRole("tab",{name:"Videoaulas"}));
+ expect(screen.getByRole("heading",{name:"QA vídeo acessível"})).toBeTruthy();
+ expect(location.search).toContain(management.id);
+});
