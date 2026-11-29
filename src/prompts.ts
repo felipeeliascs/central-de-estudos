@@ -3,6 +3,8 @@ import { libraryContract } from "./library-import";
 import { incidenceBatchContract, eligibleIncidenceItems } from "./incidence-import";
 import { parseContest, type ContestDocument } from "./contest-schema";
 import { trailContract } from "./trails";
+import { incidenceSummary } from "./incidence";
+import type { Incidence } from "./productivity-data";
 import { videoBatchContract } from "./video-batch";
 import { contractExamples, contracts } from "./prompt-contracts";
 export type PromptTemplate = {
@@ -100,8 +102,8 @@ export const templates: PromptTemplate[] = [
     "Analise apenas provas disponibilizadas ou consultadas. Informe banca, período, amostra, ocorrências por assunto, cálculo e fonte verificável. Nunca invente incidência. A conferência e o cadastro são manuais no Raio-X.",
     "none",
   ],
-  ["incidencia-json","Calcular incidência por assunto · JSON","Analisar fontes de provas e importar evidências por assunto.","Analise somente provas e questões disponibilizadas ou consultadas em fontes verificáveis. Conte as ocorrências e o tamanho da amostra, sem inventar números ou URLs. A frequência histórica não é probabilidade da próxima prova. A revisão humana das fontes e das contagens é obrigatória.","none"],
-  ["trilhas", "Organizar trilha lógica de estudos", "Sugerir pré-requisitos e ordem revisável para o edital.", "Organize os assuntos fornecidos em uma sequência lógica, com pré-requisitos pedagógicos justificáveis, duração estimada e prioridade estimada. Use somente os UUIDs fornecidos. Priorize incidência histórica apenas quando houver banca, unidade (provas ou questões), período, fonte e amostra documentados. Não estime probabilidade da próxima prova. O sistema utiliza o Raio-X para ordenar pela frequência documentada; não invente taxas ou inclua incidência no JSON de configuração. Preserve conteúdos e progresso existentes.", "none"],
+  ["incidencia-json","Calcular incidência por assunto · JSON","Analisar fontes de provas e importar evidências por assunto.","Analise somente provas e questões disponibilizadas ou consultadas em fontes verificáveis. Conte as ocorrências e o tamanho da amostra, sem inventar números ou URLs. A frequência histórica não é probabilidade da próxima prova. O percentual exibido será occurrences/sample × 100, sempre com o denominador correto. A revisão humana das fontes e das contagens é obrigatória. O lote substituirá toda a incidência anterior desta banca no concurso, inclusive removendo dados omitidos; produza a cobertura completa, sem misturar corpus antigos e novos.","none"],
+  ["trilhas", "Organizar trilha lógica de estudos", "Sugerir pré-requisitos e ordem revisável para o edital.", "Organize os assuntos fornecidos em uma sequência lógica, com pré-requisitos pedagógicos justificáveis, duração estimada e prioridade estimada. Use somente os UUIDs fornecidos. Priorize incidência histórica apenas quando houver banca, unidade (provas ou questões), período, fonte e amostra documentados. Não estime probabilidade da próxima prova. Entre assuntos disponíveis, estude primeiro os de maior frequência documentada, antecipando a cadeia de pré-requisitos dos conteúdos mais incidentes. Não adie um assunto de alta incidência apenas porque seu pré-requisito tem incidência baixa. O sistema utiliza o Raio-X para ordenar pela frequência documentada; não invente taxas ou inclua incidência no JSON de configuração. Preserve conteúdos e progresso existentes.", "none"],
   ["biblioteca-json","Gerar materiais para a Biblioteca · JSON","Criar materiais reutilizáveis no acervo.","Produza materiais a partir das fontes fornecidas, sem vincular a um concurso nem inventar fatos, autores, obras, edições ou URLs. Use IDs externos estáveis e apenas os campos do contrato library_batch. Resumos, mapas mentais textuais e anotações usam kind text; links verificados usam link/youtube. Para mapas em imagem ou PDFs, o envio será pelo cadastro individual. Retorne somente JSON válido, sem cercas de código, até 512 KiB e 300 entradas. Cada título tem até 180 caracteres; detalhes vão no body. Dados opcionais desconhecidos devem ser omitidos, sem null.","none"],
 ].map(([id, title, description, body, target]) => ({
   id,
@@ -109,7 +111,7 @@ export const templates: PromptTemplate[] = [
   description,
   body,
   target: target as PromptTemplate["target"],
-  revision: 2,
+  revision: ["incidencia-json", "trilhas"].includes(id) ? 3 : 2,
   steps:
     "1. Selecione o contexto. 2. Copie o prompt. 3. Forneça os documentos à IA externa. 4. Revise a resposta e suas fontes.",
   example:
@@ -130,6 +132,7 @@ export type Context = {
   performance: string;
   trailTopics?: { topic_id: string; name: string; parent_id: string | null }[];
   trailContest?: string;
+  trailIncidence?: Incidence[];
   videoMode?: "fixed" | "complete";
   mockBatch?: number;
   questionTopics?: { topic_id: string; name: string; discipline_id: string; discipline_name: string }[];
@@ -207,6 +210,7 @@ export function buildPrompt(template: PromptTemplate, context: Context) {
       "Use o mesmo corpus, período e denominador para todo o lote. Para assuntos pais, conte a união das provas/questões dos subassuntos, sem somar ocorrências duplicadas. Não confunda assuntos relacionados com ocorrência comprovada.",
       "Informe period_start e period_end conforme as provas realmente analisadas. Use entries para evidências comprovadas e unavailable para lacunas, com reason de 1 a 180 caracteres. Zero só é válido se o corpus foi analisado e não continha o assunto. Sem documentos ou navegação verificável, solicite as fontes antes de gerar o lote; não invente uma amostra.",
       "Cada item usa o ID externo exato fornecido, nunca UUID ou nome. Não envie percentuais: a Central calcula occurrences/sample × 100. Não altere a banca, não inclua campos extras nem cercas Markdown. URLs têm até 2000 caracteres.",
+      "Substituição completa: envie cada ID elegível exatamente uma vez, em entries ou unavailable. Um item omitido ou indisponível perderá a medição anterior desta banca. Se faltarem fontes, explicite a lacuna; não use um percentual antigo como se pertencesse ao novo corpus.",
       "Assuntos/subassuntos elegíveis:", JSON.stringify(items.map(x=>({item:x.id,name:x.name,kind:x.kind,parent:x.parent})),null,2),
       incidenceBatchContract,
       "Exemplo de estrutura com contagens inteiramente fictícias, que não são dados reais do edital:", JSON.stringify({schema_version:"1.0",type:"incidence_batch",contest_id:incidenceDoc.id,board:incidenceDoc.board,measure:context.incidenceMeasure ?? "exams",period_start:"2020-01-01",period_end:"2025-12-31",sample:20,entries:[{item:items[0].id,occurrences:5,source_url:"https://example.org/provas-ficticias"}],unavailable:[]},null,2)
@@ -227,7 +231,7 @@ export function buildPrompt(template: PromptTemplate, context: Context) {
     "Escape aspas duplas e quebras de linha dentro dos textos. Campos opcionais desconhecidos são omitidos, sem null. IDs minúsculos ASCII estáveis, sem acentos; reimportações devem preservar os mesmos IDs.",
   );
   if (libraryOutput) lines.push("Contrato para importação na Biblioteca:",libraryContract,"Seções aceitas: Teoria e resumos, Mapas mentais, Anotações pessoais, Bibliografia, Legislação, Videoaulas, Questões externas ou Flashcards. Frente e verso são obrigatórios em Flashcards. Não gere IDs de conta, caminhos de arquivos, permissões ou vínculos. A prévia identifica duplicatas e exige revisão humana.");
-  if (template.id === "trilhas") lines.push("Retorne apenas JSON para o importador de Trilhas:", trailContract, "UUID do concurso: " + (context.trailContest || "Selecione um concurso na Central de Prompts."), "Assuntos e relações do edital:", JSON.stringify(context.trailTopics ?? [], null, 2), 'Exemplo fictício: {"schema_version":"1.0","type":"study_trail","contest_id":"UUID_DO_CONCURSO","topics":[{"topic_id":"UUID_DO_ASSUNTO","requires":[],"minutes":45,"estimated_priority":"medium"}]}');
+  if (template.id === "trilhas") lines.push("Cobertura completa do concurso, sem limitar aos filtros nem à quantidade. Ordene os assuntos pela maior incidência documentada na unidade selecionada, antecipando suas cadeias de pré-requisitos. O array e requires devem ser consistentes; não crie ciclos nem dependências por mera semelhança de títulos.", "Unidade selecionada: " + (context.incidenceMeasure ?? "exams"), "Evidências disponíveis no Raio-X (somente desta banca e unidade):", JSON.stringify((context.trailIncidence ?? []).filter(row=> row.board===context.board && row.measure===(context.incidenceMeasure ?? "exams") && incidenceSummary(row)),null,2), "Retorne apenas JSON para o importador de Trilhas:", trailContract, "UUID do concurso: " + (context.trailContest || "Selecione um concurso na Central de Prompts."), "Assuntos e relações do edital:", JSON.stringify(context.trailTopics ?? [], null, 2), 'Exemplo fictício: {"schema_version":"1.0","type":"study_trail","contest_id":"UUID_DO_CONCURSO","topics":[{"topic_id":"UUID_DO_ASSUNTO","requires":[],"minutes":45,"estimated_priority":"medium"}]}');
   if (template.id === "retificacao" || template.id === "videos" || template.id === "simulados")
     lines.push(
       "JSON existente para atualização:",

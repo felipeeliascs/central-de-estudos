@@ -1,6 +1,6 @@
 import { useEffect, useId, useState } from "react";
 import { ModulePage } from "./ModulePage";
-import { productivityStore } from "./productivity-data";
+import { productivityStore, readHistoricalIncidence, type Incidence } from "./productivity-data";
 import { supabase } from "./repository";
 import {
   buildPrompt,
@@ -48,6 +48,8 @@ export function PromptPanel({
   const [role, setRole] = useState("");
   const [author, setAuthor] = useState("");
   const [work, setWork] = useState("");
+  const [trailEvidenceStatus, setTrailEvidenceStatus] = useState<"loading"|"ready"|"error">("loading");
+  const [trailIncidence, setTrailIncidence] = useState<Incidence[]>([]);
   const [incidenceMeasure, setIncidenceMeasure] = useState<"exams" | "questions">("exams");
   const [videoMode, setVideoMode] = useState<"fixed" | "complete">("fixed");
   const [mockBatch, setMockBatch] = useState(1);
@@ -116,6 +118,14 @@ export function PromptPanel({
     }; // Account and panel are recreated together.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user, demo]);
+  useEffect(() => {
+    if (id !== "trilhas") return;
+    let active = true;
+    setTrailIncidence([]); setTrailEvidenceStatus("loading");
+    readHistoricalIncidence(user,demo).then(rows=>{if(active){setTrailIncidence(rows);setTrailEvidenceStatus("ready");}})
+      .catch(e=>{if(active){setTrailEvidenceStatus("error");setError("Não foi possível consultar incidência da trilha: "+(e as Error).message);}});
+    return ()=>{active=false;};
+  },[id,user,demo]);
   const all = [...templates, ...custom];
   const selected = all.find((t) => t.id === id) ?? templates[0];
   const contests = nodes.filter((n) => n.kind === "contest");
@@ -156,13 +166,15 @@ export function PromptPanel({
     existing,
     performance,
     trailContest: contest,
-    trailTopics: subjects.map(n => ({ topic_id: n.id, name: n.name, parent_id: n.parent_id })),
+    trailTopics: nodes.filter(n => (n.kind === "topic" || n.kind === "subtopic") && path(n.id)[0]?.id === contest).map(n => ({ topic_id: n.id, name: n.name, parent_id: n.parent_id })),
+    trailIncidence: trailIncidence.filter(row => path(row.topic_id)[0]?.id === contest),
   };
   let previewText: string;
   try { previewText = buildPrompt(selected, context); }
   catch (e) { previewText = "Corrija o contexto antes de copiar: " + (e as Error).message; }
   async function copy() {
     try {
+      if (selected.id === "trilhas" && trailEvidenceStatus !== "ready") throw new Error("Aguarde a consulta da incidência da trilha; em caso de falha, reabra o módulo.");
       if (selected.id === "trilhas" && (!contest || !subjects.length)) throw new Error("Selecione um concurso com assuntos antes de copiar.");
       if ((selected.id === "videos" || selected.id === "incidencia-json")) parseContest(existing);
       if (selected.target === "questions" && selected.id !== "simulados" && !topic)
@@ -471,7 +483,7 @@ export function PromptPanel({
             </label>
           </div>
           {selected.id === "videos" && videoMode === "complete" && <p role="status">A cobertura usa todos os assuntos e subassuntos ativos do JSON abaixo, incluindo assuntos com subassuntos. Não é limitada pelos filtros nem pela quantidade fixa. A meta e os IDs aparecem na prévia do prompt; URLs não verificadas não devem ser inventadas.</p>}
-          {selected.id === "incidencia-json" && <label>Unidade para calcular incidência<select id={`${promptId}-incidence-measure`} name="incidence-measure" value={incidenceMeasure} onChange={e=>setIncidenceMeasure(e.target.value as "exams" | "questions")}><option value="exams">Provas com o assunto / provas analisadas</option><option value="questions">Questões do assunto / questões analisadas</option></select></label>}
+          {(selected.id === "incidencia-json" || selected.id === "trilhas") && <label>Unidade para calcular incidência<select id={`${promptId}-incidence-measure`} name="incidence-measure" value={incidenceMeasure} onChange={e=>setIncidenceMeasure(e.target.value as "exams" | "questions")}><option value="exams">Provas com o assunto / provas analisadas</option><option value="questions">Questões do assunto / questões analisadas</option></select></label>}
           {(selected.id === "retificacao" || selected.id === "videos" || selected.id === "incidencia-json" || selected.id === "simulados") && (
             <label>
               JSON atual do concurso
@@ -508,7 +520,7 @@ export function PromptPanel({
             </pre>
           </details>
           <div className="catalog-actions">
-            <button className="primary" onClick={() => void copy()}>
+            <button className="primary" disabled={selected.id === "trilhas" && trailEvidenceStatus !== "ready"} onClick={() => void copy()}>
               Copiar prompt
             </button>
             <a

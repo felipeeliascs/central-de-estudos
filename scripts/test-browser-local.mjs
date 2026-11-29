@@ -284,6 +284,11 @@ try {
     ...guara.items.map((n,i)=>({id:guaraIds.get(n.id),parent_id:n.parent?guaraIds.get(n.parent):nodeId(1),kind:n.kind,name:n.name,board:"",owner_id:"qa-admin",position:i,catalog_key:n.id}))],
     materials:guara.resources.map((r,i)=>({id:nodeId(1000+i),topic_id:guaraIds.get(r.item),owner_id:"qa-admin",section:"Bibliografia",title:r.title,kind:r.url?"link":"text",url:r.url??"",body:r.text??"",back:"",file_path:"",visibility:"shared",shared_with:[demoUser],position:i,embed:false,verified:false,catalog_managed:true,author:r.author,work:r.title,edition:r.edition})),checks:[],notes:[],materialLinks:[],libraryReady:true};
   const guaraTopic=guaraIds.get("ce-01");
+  const qaIncidence={topic_id:guaraTopic,board:guara.board,measure:"exams",sample:2,occurrences:1,
+    source_url:"https://github.com/felipeeliascs/central-de-estudos/blob/main/tests/fixtures/prompt-audit-corpus.json",
+    period_start:"2026-11-27",period_end:"2026-11-28"};
+  await evaluate(`localStorage.setItem("central-productivity:"+${JSON.stringify(demoUser)},${JSON.stringify(JSON.stringify({sessions:[],results:[],incidence:[qaIncidence]}))})`);
+
   await evaluate(`localStorage.setItem("central-estudos-demo-v1",${JSON.stringify(JSON.stringify(guaraState))})`);
   await call("Emulation.setDeviceMetricsOverride",{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await call("Page.navigate",{url:base+"?page=study&item="+guaraTopic});
@@ -308,6 +313,12 @@ try {
       if(page.startsWith("study&")) {
         await evaluate("[...document.querySelectorAll('[role=tab]')].find(b=>b.textContent==='Bibliografia').click()");
         await until("document.querySelectorAll('.material-card').length===75");
+        await until("document.querySelector('.collapsible-section .collapsible-meta')?.textContent.includes('50% das provas')");
+        assert.equal(await evaluate("document.querySelector('.collapsible-section .collapsible-meta').textContent.includes('simulação')"),true);
+        await evaluate("document.querySelector('.collapsible-section .collapsible-trigger').click()");
+        await until("document.querySelector('.incidence-rate strong')?.textContent==='50%'");
+        assert.equal(await evaluate("document.querySelector('.incidence-rate').textContent.includes('Simulação')"),true);
+        assert.equal(await evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth"),true,"Incidência percentual: overflow em "+width);
       }
       if(page==="library") {
         assert.equal(await evaluate("document.querySelectorAll('.library-row').length"),75);

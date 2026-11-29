@@ -11,7 +11,24 @@ export function incidenceSummary(value: Incidence): string | null {
   }
   try { safeUrl(value.source_url); } catch { return null; }
   const unit = value.measure === "exams" ? "provas" : "questões";
-  return ((value.occurrences / value.sample) * 100).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) +
-    "% das " + unit + " (" + value.occurrences + "/" + value.sample + " " + unit + ") · " +
+  return formatPercent(100 * value.occurrences / value.sample) +
+    " das " + unit + " (" + value.occurrences + "/" + value.sample + " " + unit + ") · " +
     value.board + " · " + value.period_start + " a " + value.period_end;
+}
+
+export function incidencePercentage(value: Incidence): number | null {
+  return incidenceSummary(value) ? 100 * value.occurrences / value.sample : null;
+}
+export function simulatedIncidence(value: Incidence): boolean {
+  return /\/tests\/fixtures\/prompt-audit-corpus\.json(?:[?#]|$)/.test(value.source_url);
+}
+
+function formatPercent(value: number): string {
+  if (value > 0 && value < .1) return "<0,1%";
+  if (value < 100 && value > 99.9) return ">99,9%";
+  return value.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "%";
+}
+export function incidencePercentLabel(value: Incidence): string | null {
+  const percent = incidencePercentage(value);
+  return percent === null ? null : formatPercent(percent);
 }

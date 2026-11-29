@@ -67,3 +67,15 @@ it("gera prompt de incidência com todos os IDs e denominador sem quantidade fix
   expect(text).toContain("incidence_batch 1.0");
  }
 });
+
+it("inclui incidência revisada na trilha e avisa a substituição completa",()=>{
+ const row={topic_id:"assunto-uuid",board:context.board,measure:"exams" as const,sample:10,occurrences:8,source_url:"https://example.org/provas",period_start:"2020-01-01",period_end:"2025-01-01"};
+ const prompt=buildPrompt(templates.find(t=>t.id==="trilhas")!,{...context,trailIncidence:[row,{...row,board:"Outra banca"}]});
+ expect(prompt).toContain('"occurrences": 8');
+ expect(prompt).not.toContain('"board": "Outra banca"');
+ expect(prompt).toContain("cadeias de pré-requisitos");
+ expect(templates.find(t=>t.id==="trilhas")!.revision).toBe(3);
+ const incidence=buildPrompt(templates.find(t=>t.id==="incidencia-json")!,{...context,existing:JSON.stringify(incidenceDoc)});
+ expect(incidence).toContain("Substituição completa");
+ expect(incidence).toContain("perderá a medição anterior");
+});

@@ -8,7 +8,7 @@ export type TrailSession = { id: string; topic_id: string; day: string; minutes:
 export type TrailWeek = { week: string; sessions: TrailSession[]; warnings: string[] };
 export type TrailState = { version: 1; config: TrailConfig; weeks: TrailWeek[] };
 export const weekStart = (day: string) => addDays(day, -((new Date(day + "T00:00:00Z").getUTCDay() + 6) % 7));
-export const trailContract = 'study_trail 1.0: objeto com exatamente schema_version:"1.0", type:"study_trail", contest_id (UUID do concurso fornecido), topics[]. Cada tópico: topic_id (UUID exato fornecido), requires (lista de UUIDs de pré-requisitos do mesmo concurso), minutes (inteiro de 5 a 480), estimated_priority (low/medium/high). Não invente IDs nem frequências. Não use IDs externos do catálogo em lugar dos UUIDs. Sem campos extras. Não inclua incidência neste arquivo: evidências documentadas são cadastradas e revisadas no Raio-X. Use apenas dependências justificáveis pelo conteúdo e evite ciclos.';
+export const trailContract = 'study_trail 1.0: objeto com exatamente schema_version:"1.0", type:"study_trail", contest_id (UUID do concurso fornecido), topics[]. Cada tópico: topic_id (UUID exato fornecido), requires (lista de UUIDs de pré-requisitos do mesmo concurso), minutes (inteiro de 5 a 480), estimated_priority (low/medium/high). Não invente IDs nem frequências. Não use IDs externos do catálogo em lugar dos UUIDs. Sem campos extras. Não inclua incidência neste arquivo: evidências documentadas são cadastradas e revisadas no Raio-X. Estude primeiro as maiores incidências documentadas da mesma banca e unidade, antecipando todos os seus pré-requisitos mesmo quando tenham frequência menor. A ordem no array não substitui as dependências. Use apenas dependências justificáveis pelo conteúdo e evite ciclos.';
 export function validateTrailTopics(topics: TrailTopic[], ids: Set<string>) {
   const mapped = new Map<string, TrailTopic>();
   if (topics.length > 1500) throw new Error("Limite de 1.500 assuntos.");
@@ -55,7 +55,7 @@ export function buildTrailWeek(topics: Topic[], config: TrailConfig, incidence: 
   const sessions = (previous?.sessions ?? []).filter(s => s.done).map(s => ({ ...s }));
   const warnings: string[] = [];
   const records = new Map(config.topics.map(t => [t.topic_id,t]));
-  const remaining = new Set(topics.filter(t => t.progress < 1).map(t => t.id));
+  const remaining = new Set(topics.filter(t => !topicDone(t.id,topics,weeks,config)).map(t => t.id));
   const ordered: Topic[] = [];
   const evidence = (id: string) => incidence.find(i => i.topic_id === id && i.board === board && i.measure === config.measure && incidenceSummary(i));
   const estimate = (t: Topic) => ({ low: 1, medium: 2, high: 3 }[records.get(t.id)?.estimated_priority ?? "medium"]);
@@ -65,7 +65,7 @@ export function buildTrailWeek(topics: Topic[], config: TrailConfig, incidence: 
     const cached = urgency.get(id); if (cached) return cached;
     let selected = evidence(id);
     let estimated = estimate(topics.find(t => t.id === id)!);
-    for (const child of config.topics.filter(t => t.requires.includes(id))) {
+    for (const child of config.topics.filter(t => t.requires.includes(id) && remaining.has(t.topic_id))) {
       const next = rank(child.topic_id);
       if (next.evidence && (!selected || next.evidence.occurrences / next.evidence.sample > selected.occurrences / selected.sample)) selected = next.evidence;
       estimated = Math.max(estimated,next.estimate);
@@ -83,7 +83,7 @@ export function buildTrailWeek(topics: Topic[], config: TrailConfig, incidence: 
     });
     const chosen = ready[0]; ordered.push(chosen); remaining.delete(chosen.id);
   }
-  const included = new Set(topics.filter(t => t.progress >= 1).map(t => t.id));
+  const included = new Set(topics.filter(t => topicDone(t.id,topics,weeks,config)).map(t => t.id));
   let cursor = week < today ? today : week;
   const end = addDays(week, 6);
   for (const topic of ordered) {

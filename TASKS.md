@@ -476,3 +476,15 @@ O objetivo reafirmado pelo usuário é auditar os 15 prompts e seus contratos/im
 - [x] Manter o acesso por Meus concursos e a navegação de disciplinas, assuntos e subassuntos no conteúdo principal.
 - [x] Adaptar os testes de cadastro/navegação ao fluxo pela página e conferir a ausência do bloco no menu.
 - Validação: GitHub Actions do PR, com lint, testes, build e navegador/responsividade. Sem migrações.
+
+
+## 29/11/2026 — Percentuais de incidência e substituição por lote
+
+- [x] Destacar o percentual da amostra nos assuntos e no cabeçalho recolhido, preservando unidade, amostra, banca, período e fonte.
+- [x] Identificar como simulação as duas medições QA de 50%, sem inventar dados para o restante do edital.
+- [x] Atualizar os prompts de incidência e trilhas para revisão 3, incluindo todo o concurso e evidências revisadas do Raio-X.
+- [x] Priorizar maior incidência com antecipação de cadeias de pré-requisitos, sem transferir percentuais e sem elevar urgência por dependentes concluídos.
+- [x] Preparar substituição completa por concurso+banca, com prévia de remoções, atomicidade, concorrência e valores anteriores no recibo de auditoria.
+- [x] Acrescentar testes de percentuais, reimportação, dependências, lacunas, permissões e preservação de notas.
+- [ ] Após autorização: aplicar migração 019, incorporar e publicar. Nenhuma alteração de incidência em produção foi feita nesta tarefa.
+- Detalhes e limites em [INCIDENCIA-JSON.md](INCIDENCIA-JSON.md). Validação executada no GitHub Actions do PR.
