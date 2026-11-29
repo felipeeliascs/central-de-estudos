@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "type": "qa_activity_manifest",
+  "contest_id": "qa-guaratingueta-prompts-20261128",
+  "questions": [
+    {
+      "item_id": "pt-classes-5",
+      "statement": "[QA 5] Em “Os estudantes revisaram o texto e o reescreveram”, o último “o” é:",
+      "options": [
+        "artigo definido que acompanha estudantes",
+        "pronome oblíquo que retoma texto",
+        "preposição que indica finalidade",
+        "conjunção adversativa",
+        "advérbio de intensidade"
+      ],
+      "answer": 1,
+      "explanation": "O último o substitui o substantivo texto e funciona como objeto direto de reescreveram. O o anterior acompanha texto como artigo.",
+      "source": "ai_generated",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source_name": "Questão original gerada por IA — validação restrita"
+    },
+    {
+      "item_id": "mat-04",
+      "statement": "[QA 5] Um produto de R$ 200 recebe desconto de 10% e depois aumento de 10% sobre o valor descontado. Qual o preço final?",
+      "options": [
+        "R$ 198",
+        "R$ 200",
+        "R$ 180",
+        "R$ 220",
+        "R$ 202"
+      ],
+      "answer": 0,
+      "explanation": "200 × 0,90 = 180; depois 180 × 1,10 = 198. As bases dos percentuais são diferentes.",
+      "source": "ai_generated",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source_name": "Questão original gerada por IA — validação restrita"
+    },
+    {
+      "item_id": "inf-03-4",
+      "statement": "[QA 5] No Excel, ao copiar a fórmula =A1+$B$1 da célula C1 para C2, a fórmula resultante é:",
+      "options": [
+        "=A1+$B$2",
+        "=$A$2+B2",
+        "=A2+$B$1",
+        "=B1+$C$1",
+        "=A1+$B$1"
+      ],
+      "answer": 2,
+      "explanation": "A referência relativa A1 avança uma linha para A2. $B$1 permanece absoluta.",
+      "source": "ai_generated",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source_name": "Questão original gerada por IA — validação restrita"
+    },
+    {
+      "item_id": "ce-59",
+      "statement": "[QA 5] Qual ação caracteriza o uso formativo da avaliação pelo coordenador e pelos professores?",
+      "options": [
+        "Registrar apenas uma classificação final",
+        "Usar uma única prova para rotular estudantes",
+        "Divulgar ranking como intervenção suficiente",
+        "Analisar evidências, oferecer devolutivas e replanejar o ensino",
+        "Desconsiderar os critérios de aprendizagem"
+      ],
+      "answer": 3,
+      "explanation": "A função formativa utiliza evidências durante o processo para apoiar intervenções e a aprendizagem, com devolutivas e replanejamento.",
+      "source": "ai_generated",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source_name": "Questão original gerada por IA — validação restrita"
+    },
+    {
+      "item_id": "ce-03",
+      "statement": "[QA 5] Uma prática coerente com a gestão democrática na construção do projeto político-pedagógico é:",
+      "options": [
+        "Delegar toda decisão a fornecedor externo",
+        "Tratar o documento como formulário imutável",
+        "Restringir participação à assinatura final",
+        "Substituir diagnóstico por votação sem discussão",
+        "Envolver a comunidade no diagnóstico, nas ações e no acompanhamento"
+      ],
+      "answer": 4,
+      "explanation": "A participação efetiva inclui discutir necessidades, construir ações, assumir responsabilidades e acompanhar os resultados.",
+      "source": "ai_generated",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source_name": "Questão original gerada por IA — validação restrita"
+    }
+  ],
+  "flashcards": {
+    "item_id": "ce-programa",
+    "document": {
+      "schema_version": "1.0",
+      "type": "flashcard_deck",
+      "deck": {
+        "title": "QA — cinco cartões de revisão pedagógica",
+        "author": "Conteúdo original gerado por IA; revisão necessária"
+      },
+      "cards": [
+        {
+          "front": "O que distingue gestão democrática de uma consulta pontual?",
+          "back": "A participação acompanha diagnóstico, decisões, responsabilidades e avaliação; consultar opiniões isoladamente não garante participação efetiva."
+        },
+        {
+          "front": "Que elementos articulam o projeto político-pedagógico?",
+          "back": "Diagnóstico da realidade, finalidades, ações, responsabilidades e avaliação, construídos e revistos coletivamente."
+        },
+        {
+          "front": "Educação integral é sinônimo de mais horas na escola?",
+          "back": "Não. Educação integral envolve múltiplas dimensões da formação; ampliar o tempo, isoladamente, não garante essa articulação."
+        },
+        {
+          "front": "Como alfabetização e letramento se relacionam?",
+          "back": "Alfabetização envolve apropriar-se do sistema de escrita; letramento envolve usos sociais da leitura e escrita. São dimensões relacionadas, sem se reduzirem uma à outra."
+        },
+        {
+          "front": "Qual uso torna a avaliação formativa?",
+          "back": "Usar critérios e evidências durante a aprendizagem para oferecer devolutivas e replanejar intervenções."
+        }
+      ]
+    }
+  }
+}

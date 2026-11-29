@@ -1,0 +1,2704 @@
+{
+  "schema_version": "1.0",
+  "type": "qa_population_manifest",
+  "contest_id": "qa-guaratingueta-prompts-20261128",
+  "generated_at": "2026-11-29",
+  "purpose": "Roteiro QA: importar cada materials como library_batch no conteúdo correspondente pela interface. Manifesto não é contrato da aplicação.",
+  "groups": [
+    {
+      "item_id": "pt-01",
+      "name": "Leitura e interpretação de textos literários e não literários",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-22ia3ppjr7c",
+          "title": "INTERPRETAÇÃO de TEXTOS para CONCURSO - Nunca mais erre!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=22iA3PPjr7c",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-01",
+          "title": "Resumo — Leitura e interpretação de textos literários e não literários",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nLeitura e interpretação de textos literários e não literários\n\n1. Distinguir informação explícita de inferência; justificar a resposta com indícios do texto.\n\n2. Identificar tema, finalidade, interlocutor e ponto de vista antes de avaliar alternativas.\n\n3. Exemplo: uma opinião do narrador não equivale automaticamente à posição do autor.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-01",
+          "title": "Leituras — Leitura e interpretação de textos literários e não literários",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Leitura e interpretação de textos literários e não literários.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-01",
+          "title": "Mapa textual — Leitura e interpretação de textos literários e não literários",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nLeitura e interpretação de textos literários e não literários\n├─ Eixo 1: Distinguir informação explícita de inferência; justificar a resposta com indícios do texto.\n├─ Eixo 2: Identificar tema, finalidade, interlocutor e ponto de vista antes de avaliar alternativas.\n├─ Eixo 3: Exemplo: uma opinião do narrador não equivale automaticamente à posição do autor.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-01",
+          "title": "Busca de questões — Leitura e interpretação de textos literários e não literários",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Leitura%20e%20interpreta%C3%A7%C3%A3o%20de%20textos%20liter%C3%A1rios%20e%20n%C3%A3o%20liter%C3%A1rios",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nDistinguir informação explícita de inferência; justificar a resposta com indícios do texto.\n\nIdentificar tema, finalidade, interlocutor e ponto de vista antes de avaliar alternativas.\n\nExemplo: uma opinião do narrador não equivale automaticamente à posição do autor.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-02",
+      "name": "Sinônimos e antônimos",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-0h9qwu12k2k",
+          "title": "Sinônimos e Antônimos (Sinonímia e Antonímia)",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=0h9QWu12k2k",
+          "author": "Português para Concursos - com Diego Pureza",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-02",
+          "title": "Resumo — Sinônimos e antônimos",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSinônimos e antônimos\n\n1. Sinonímia e antonímia dependem do contexto; substituições podem alterar intensidade, registro e sentido.\n\n2. Comparar a palavra no trecho completo, preservando a classe e a relação sintática.\n\n3. Exemplo: claro pode significar luminoso, evidente ou de cor suave, conforme o uso.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-02",
+          "title": "Leituras — Sinônimos e antônimos",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Sinônimos e antônimos.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-02",
+          "title": "Mapa textual — Sinônimos e antônimos",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSinônimos e antônimos\n├─ Eixo 1: Sinonímia e antonímia dependem do contexto; substituições podem alterar intensidade, registro e sentido.\n├─ Eixo 2: Comparar a palavra no trecho completo, preservando a classe e a relação sintática.\n├─ Eixo 3: Exemplo: claro pode significar luminoso, evidente ou de cor suave, conforme o uso.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-02",
+          "title": "Busca de questões — Sinônimos e antônimos",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Sin%C3%B4nimos%20e%20ant%C3%B4nimos",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSinonímia e antonímia dependem do contexto; substituições podem alterar intensidade, registro e sentido.\n\nComparar a palavra no trecho completo, preservando a classe e a relação sintática.\n\nExemplo: claro pode significar luminoso, evidente ou de cor suave, conforme o uso.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-03",
+      "name": "Sentido próprio e figurado das palavras",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-jaoazsx4llm",
+          "title": "DENOTAÇÃO e CONOTAÇÃO - Aula de Português para concurso",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=jaoaZsx4LlM",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-03",
+          "title": "Resumo — Sentido próprio e figurado das palavras",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSentido próprio e figurado das palavras\n\n1. Sentido próprio é literal; sentido figurado resulta de usos expressivos e do contexto.\n\n2. Reconhecer metáfora e outras relações sem tomar uma imagem como descrição factual.\n\n3. Exemplo: a expressão quebrar o silêncio não indica a quebra de um objeto.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-03",
+          "title": "Leituras — Sentido próprio e figurado das palavras",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Sentido próprio e figurado das palavras.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-03",
+          "title": "Mapa textual — Sentido próprio e figurado das palavras",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSentido próprio e figurado das palavras\n├─ Eixo 1: Sentido próprio é literal; sentido figurado resulta de usos expressivos e do contexto.\n├─ Eixo 2: Reconhecer metáfora e outras relações sem tomar uma imagem como descrição factual.\n├─ Eixo 3: Exemplo: a expressão quebrar o silêncio não indica a quebra de um objeto.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-03",
+          "title": "Busca de questões — Sentido próprio e figurado das palavras",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Sentido%20pr%C3%B3prio%20e%20figurado%20das%20palavras",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSentido próprio é literal; sentido figurado resulta de usos expressivos e do contexto.\n\nReconhecer metáfora e outras relações sem tomar uma imagem como descrição factual.\n\nExemplo: a expressão quebrar o silêncio não indica a quebra de um objeto.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-04",
+      "name": "Pontuação",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-g8stjzy-87k",
+          "title": "PONTUAÇÃO - Aulão completo para Concurso Público!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=G8Stjzy-87k",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-04",
+          "title": "Resumo — Pontuação",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPontuação\n\n1. Pontuação organiza relações sintáticas e pode mudar o sentido do enunciado.\n\n2. Em regra, não separe sujeito e verbo nem verbo e complemento por vírgula.\n\n3. Compare: Não espere. / Não, espere. A vírgula muda a orientação.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-04",
+          "title": "Leituras — Pontuação",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Pontuação.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-04",
+          "title": "Mapa textual — Pontuação",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPontuação\n├─ Eixo 1: Pontuação organiza relações sintáticas e pode mudar o sentido do enunciado.\n├─ Eixo 2: Em regra, não separe sujeito e verbo nem verbo e complemento por vírgula.\n├─ Eixo 3: Compare: Não espere. / Não, espere. A vírgula muda a orientação.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-04",
+          "title": "Busca de questões — Pontuação",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Pontua%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPontuação organiza relações sintáticas e pode mudar o sentido do enunciado.\n\nEm regra, não separe sujeito e verbo nem verbo e complemento por vírgula.\n\nCompare: Não espere. / Não, espere. A vírgula muda a orientação.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-05",
+      "name": "Classes de palavras: emprego e sentido",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-05",
+          "title": "Resumo — Classes de palavras: emprego e sentido",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nClasses de palavras: emprego e sentido\n\n1. A classe de uma palavra depende de suas propriedades e de seu emprego no enunciado.\n\n2. Diferencie palavras variáveis e invariáveis e observe as relações entre elas.\n\n3. Exemplo: o jantar contém substantivo; vamos jantar contém verbo.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-05",
+          "title": "Leituras — Classes de palavras: emprego e sentido",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Classes de palavras: emprego e sentido.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-05",
+          "title": "Mapa textual — Classes de palavras: emprego e sentido",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nClasses de palavras: emprego e sentido\n├─ Eixo 1: A classe de uma palavra depende de suas propriedades e de seu emprego no enunciado.\n├─ Eixo 2: Diferencie palavras variáveis e invariáveis e observe as relações entre elas.\n├─ Eixo 3: Exemplo: o jantar contém substantivo; vamos jantar contém verbo.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-05",
+          "title": "Busca de questões — Classes de palavras: emprego e sentido",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Classes%20de%20palavras%3A%20emprego%20e%20sentido",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nA classe de uma palavra depende de suas propriedades e de seu emprego no enunciado.\n\nDiferencie palavras variáveis e invariáveis e observe as relações entre elas.\n\nExemplo: o jantar contém substantivo; vamos jantar contém verbo.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-06",
+      "name": "Concordância verbal e nominal",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-4bzosqo-yge",
+          "title": "Concordância Verbal e Nominal: Regras e Pegadinhas de Concurso | Português para Concursos | Aula 08",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=4bZOSQo-YGE",
+          "author": "Gran Cursos Online",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-06",
+          "title": "Resumo — Concordância verbal e nominal",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConcordância verbal e nominal\n\n1. Concordância verbal relaciona verbo e sujeito; concordância nominal relaciona nomes e seus determinantes.\n\n2. Identifique o núcleo do sujeito, evitando concordar por proximidade.\n\n3. Exemplo: A lista de livros chegou; o núcleo é lista, não livros.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-06",
+          "title": "Leituras — Concordância verbal e nominal",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Concordância verbal e nominal.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-06",
+          "title": "Mapa textual — Concordância verbal e nominal",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConcordância verbal e nominal\n├─ Eixo 1: Concordância verbal relaciona verbo e sujeito; concordância nominal relaciona nomes e seus determinantes.\n├─ Eixo 2: Identifique o núcleo do sujeito, evitando concordar por proximidade.\n├─ Eixo 3: Exemplo: A lista de livros chegou; o núcleo é lista, não livros.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-06",
+          "title": "Busca de questões — Concordância verbal e nominal",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Concord%C3%A2ncia%20verbal%20e%20nominal",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConcordância verbal relaciona verbo e sujeito; concordância nominal relaciona nomes e seus determinantes.\n\nIdentifique o núcleo do sujeito, evitando concordar por proximidade.\n\nExemplo: A lista de livros chegou; o núcleo é lista, não livros.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-07",
+      "name": "Regência verbal e nominal",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-ul6rogrczcs",
+          "title": "Regência Verbal e Nominal - Aprenda a teoria e acerte as questões!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ul6rogRczCs",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-07",
+          "title": "Resumo — Regência verbal e nominal",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRegência verbal e nominal\n\n1. Regência descreve a relação entre um termo e o complemento, inclusive a preposição exigida.\n\n2. A mesma palavra pode mudar de sentido e de regência conforme o uso.\n\n3. Exemplo: gostar de exige de; a escolha da preposição deve respeitar o contexto.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-07",
+          "title": "Leituras — Regência verbal e nominal",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Regência verbal e nominal.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-07",
+          "title": "Mapa textual — Regência verbal e nominal",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRegência verbal e nominal\n├─ Eixo 1: Regência descreve a relação entre um termo e o complemento, inclusive a preposição exigida.\n├─ Eixo 2: A mesma palavra pode mudar de sentido e de regência conforme o uso.\n├─ Eixo 3: Exemplo: gostar de exige de; a escolha da preposição deve respeitar o contexto.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-07",
+          "title": "Busca de questões — Regência verbal e nominal",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Reg%C3%AAncia%20verbal%20e%20nominal",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRegência descreve a relação entre um termo e o complemento, inclusive a preposição exigida.\n\nA mesma palavra pode mudar de sentido e de regência conforme o uso.\n\nExemplo: gostar de exige de; a escolha da preposição deve respeitar o contexto.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-08",
+      "name": "Colocação pronominal",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-zgnfk9msc5w",
+          "title": "Colocação pronominal: próclise, mesóclise e ênclise",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=zgNfk9msC5w",
+          "author": "Português com Carla Holz",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-08",
+          "title": "Resumo — Colocação pronominal",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nColocação pronominal\n\n1. Próclise, ênclise e mesóclise distinguem a posição de pronomes átonos em relação ao verbo.\n\n2. Reconheça fatores de atração e diferencie o uso formal das variedades de fala.\n\n3. Exemplo de próclise: Não me avisaram.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-08",
+          "title": "Leituras — Colocação pronominal",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Colocação pronominal.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-08",
+          "title": "Mapa textual — Colocação pronominal",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nColocação pronominal\n├─ Eixo 1: Próclise, ênclise e mesóclise distinguem a posição de pronomes átonos em relação ao verbo.\n├─ Eixo 2: Reconheça fatores de atração e diferencie o uso formal das variedades de fala.\n├─ Eixo 3: Exemplo de próclise: Não me avisaram.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-08",
+          "title": "Busca de questões — Colocação pronominal",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Coloca%C3%A7%C3%A3o%20pronominal",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPróclise, ênclise e mesóclise distinguem a posição de pronomes átonos em relação ao verbo.\n\nReconheça fatores de atração e diferencie o uso formal das variedades de fala.\n\nExemplo de próclise: Não me avisaram.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-09",
+      "name": "Crase",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-ja9yqtglotg",
+          "title": "CRASE - LÍNGUA PORTUGUESA - TJ PR (IBFC) - AULA 07",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ja9YQtGLOtg",
+          "author": "Focus Concursos",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-09",
+          "title": "Resumo — Crase",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nCrase\n\n1. O acento grave costuma indicar o encontro da preposição a com artigo ou demonstrativo iniciado por a.\n\n2. Verifique separadamente a exigência da preposição e a presença do artigo.\n\n3. Exemplo: fui à escola; antes de verbo, não ocorre esse encontro com artigo.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-09",
+          "title": "Leituras — Crase",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Crase.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-09",
+          "title": "Mapa textual — Crase",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nCrase\n├─ Eixo 1: O acento grave costuma indicar o encontro da preposição a com artigo ou demonstrativo iniciado por a.\n├─ Eixo 2: Verifique separadamente a exigência da preposição e a presença do artigo.\n├─ Eixo 3: Exemplo: fui à escola; antes de verbo, não ocorre esse encontro com artigo.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-09",
+          "title": "Busca de questões — Crase",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Crase",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nO acento grave costuma indicar o encontro da preposição a com artigo ou demonstrativo iniciado por a.\n\nVerifique separadamente a exigência da preposição e a presença do artigo.\n\nExemplo: fui à escola; antes de verbo, não ocorre esse encontro com artigo.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-1",
+      "name": "Substantivo",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-1",
+          "title": "Resumo — Substantivo",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubstantivo\n\n1. Substantivos nomeiam seres, ações, estados e conceitos.\n\n2. Observe flexões e a substantivação de palavras de outras classes.\n\n3. Exemplo: o belo contém um adjetivo substantivado.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-1",
+          "title": "Leituras — Substantivo",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Substantivo.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-1",
+          "title": "Mapa textual — Substantivo",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubstantivo\n├─ Eixo 1: Substantivos nomeiam seres, ações, estados e conceitos.\n├─ Eixo 2: Observe flexões e a substantivação de palavras de outras classes.\n├─ Eixo 3: Exemplo: o belo contém um adjetivo substantivado.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-1",
+          "title": "Busca de questões — Substantivo",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Substantivo",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubstantivos nomeiam seres, ações, estados e conceitos.\n\nObserve flexões e a substantivação de palavras de outras classes.\n\nExemplo: o belo contém um adjetivo substantivado.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-2",
+      "name": "Adjetivo",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-2",
+          "title": "Resumo — Adjetivo",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdjetivo\n\n1. Adjetivos caracterizam ou delimitam substantivos.\n\n2. A posição do adjetivo pode alterar o sentido da expressão.\n\n3. Compare: um grande homem e um homem grande.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-2",
+          "title": "Leituras — Adjetivo",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Adjetivo.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-2",
+          "title": "Mapa textual — Adjetivo",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdjetivo\n├─ Eixo 1: Adjetivos caracterizam ou delimitam substantivos.\n├─ Eixo 2: A posição do adjetivo pode alterar o sentido da expressão.\n├─ Eixo 3: Compare: um grande homem e um homem grande.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-2",
+          "title": "Busca de questões — Adjetivo",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Adjetivo",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdjetivos caracterizam ou delimitam substantivos.\n\nA posição do adjetivo pode alterar o sentido da expressão.\n\nCompare: um grande homem e um homem grande.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-3",
+      "name": "Numeral",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-3",
+          "title": "Resumo — Numeral",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNumeral\n\n1. Numerais indicam quantidade, ordem, multiplicação ou fração.\n\n2. Diferencie emprego numeral e emprego como artigo pelo contexto.\n\n3. Exemplo: segundo colocado expressa ordem.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-3",
+          "title": "Leituras — Numeral",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Numeral.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-3",
+          "title": "Mapa textual — Numeral",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNumeral\n├─ Eixo 1: Numerais indicam quantidade, ordem, multiplicação ou fração.\n├─ Eixo 2: Diferencie emprego numeral e emprego como artigo pelo contexto.\n├─ Eixo 3: Exemplo: segundo colocado expressa ordem.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-3",
+          "title": "Busca de questões — Numeral",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Numeral",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNumerais indicam quantidade, ordem, multiplicação ou fração.\n\nDiferencie emprego numeral e emprego como artigo pelo contexto.\n\nExemplo: segundo colocado expressa ordem.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-4",
+      "name": "Artigo",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-4",
+          "title": "Resumo — Artigo",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nArtigo\n\n1. Artigos acompanham substantivos e podem marcar referência definida ou indefinida.\n\n2. O artigo pode substantivar outra classe de palavra.\n\n3. Compare: um livro e o livro na progressão de um texto.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-4",
+          "title": "Leituras — Artigo",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Artigo.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-4",
+          "title": "Mapa textual — Artigo",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nArtigo\n├─ Eixo 1: Artigos acompanham substantivos e podem marcar referência definida ou indefinida.\n├─ Eixo 2: O artigo pode substantivar outra classe de palavra.\n├─ Eixo 3: Compare: um livro e o livro na progressão de um texto.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-4",
+          "title": "Busca de questões — Artigo",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Artigo",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nArtigos acompanham substantivos e podem marcar referência definida ou indefinida.\n\nO artigo pode substantivar outra classe de palavra.\n\nCompare: um livro e o livro na progressão de um texto.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-5",
+      "name": "Pronome",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-5",
+          "title": "Resumo — Pronome",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPronome\n\n1. Pronomes indicam pessoas do discurso, posse, localização ou retomada de referentes.\n\n2. Reconheça o antecedente e verifique ambiguidades na referenciação.\n\n3. Exemplo: em Ana encontrou Bia e a cumprimentou, a retoma Bia.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-5",
+          "title": "Leituras — Pronome",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Pronome.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-5",
+          "title": "Mapa textual — Pronome",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPronome\n├─ Eixo 1: Pronomes indicam pessoas do discurso, posse, localização ou retomada de referentes.\n├─ Eixo 2: Reconheça o antecedente e verifique ambiguidades na referenciação.\n├─ Eixo 3: Exemplo: em Ana encontrou Bia e a cumprimentou, a retoma Bia.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-5",
+          "title": "Busca de questões — Pronome",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Pronome",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPronomes indicam pessoas do discurso, posse, localização ou retomada de referentes.\n\nReconheça o antecedente e verifique ambiguidades na referenciação.\n\nExemplo: em Ana encontrou Bia e a cumprimentou, a retoma Bia.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-6",
+      "name": "Verbo",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-6",
+          "title": "Resumo — Verbo",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVerbo\n\n1. Verbos expressam processos, ações, estados e ocorrências em diferentes tempos e modos.\n\n2. Diferencie tempo verbal de localização temporal efetiva no contexto.\n\n3. Exemplo: Amanhã eu viajo usa presente com referência futura.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-6",
+          "title": "Leituras — Verbo",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Verbo.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-6",
+          "title": "Mapa textual — Verbo",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVerbo\n├─ Eixo 1: Verbos expressam processos, ações, estados e ocorrências em diferentes tempos e modos.\n├─ Eixo 2: Diferencie tempo verbal de localização temporal efetiva no contexto.\n├─ Eixo 3: Exemplo: Amanhã eu viajo usa presente com referência futura.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-6",
+          "title": "Busca de questões — Verbo",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Verbo",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVerbos expressam processos, ações, estados e ocorrências em diferentes tempos e modos.\n\nDiferencie tempo verbal de localização temporal efetiva no contexto.\n\nExemplo: Amanhã eu viajo usa presente com referência futura.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-7",
+      "name": "Advérbio",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-7",
+          "title": "Resumo — Advérbio",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdvérbio\n\n1. Advérbios modificam verbos, adjetivos, outros advérbios ou o enunciado.\n\n2. Sua classificação depende do valor circunstancial ou discursivo.\n\n3. Exemplo: muito em muito cedo intensifica o advérbio cedo.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-7",
+          "title": "Leituras — Advérbio",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Advérbio.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-7",
+          "title": "Mapa textual — Advérbio",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdvérbio\n├─ Eixo 1: Advérbios modificam verbos, adjetivos, outros advérbios ou o enunciado.\n├─ Eixo 2: Sua classificação depende do valor circunstancial ou discursivo.\n├─ Eixo 3: Exemplo: muito em muito cedo intensifica o advérbio cedo.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-7",
+          "title": "Busca de questões — Advérbio",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Adv%C3%A9rbio",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdvérbios modificam verbos, adjetivos, outros advérbios ou o enunciado.\n\nSua classificação depende do valor circunstancial ou discursivo.\n\nExemplo: muito em muito cedo intensifica o advérbio cedo.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-8",
+      "name": "Preposição",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-8",
+          "title": "Resumo — Preposição",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPreposição\n\n1. Preposições estabelecem relações entre termos e integram construções de regência.\n\n2. A relação semântica deve ser inferida no contexto, não pela preposição isolada.\n\n3. Compare: livro de matemática e mesa de madeira.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-8",
+          "title": "Leituras — Preposição",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Preposição.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-8",
+          "title": "Mapa textual — Preposição",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPreposição\n├─ Eixo 1: Preposições estabelecem relações entre termos e integram construções de regência.\n├─ Eixo 2: A relação semântica deve ser inferida no contexto, não pela preposição isolada.\n├─ Eixo 3: Compare: livro de matemática e mesa de madeira.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-8",
+          "title": "Busca de questões — Preposição",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Preposi%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPreposições estabelecem relações entre termos e integram construções de regência.\n\nA relação semântica deve ser inferida no contexto, não pela preposição isolada.\n\nCompare: livro de matemática e mesa de madeira.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "pt-classes-9",
+      "name": "Conjunção",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-8mwnzazs40e",
+          "title": "Quais são as CLASSES DE PALAVRAS + Como são cobradas em concurso público",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=8MWNzazS40E",
+          "author": "Prof. Álvaro Ferreira",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-pt-classes-9",
+          "title": "Resumo — Conjunção",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConjunção\n\n1. Conjunções articulam termos ou orações e sinalizam relações de sentido.\n\n2. Diferencie coordenação e subordinação e teste o valor do conectivo no trecho.\n\n3. Exemplo: mas costuma marcar oposição; porque pode introduzir causa ou explicação.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-pt-classes-9",
+          "title": "Leituras — Conjunção",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://www12.senado.leg.br/manualdecomunicacao/estilos\nConfira a pertinência ao tópico Conjunção.",
+          "source": "https://www12.senado.leg.br/manualdecomunicacao/estilos"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-pt-classes-9",
+          "title": "Mapa textual — Conjunção",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConjunção\n├─ Eixo 1: Conjunções articulam termos ou orações e sinalizam relações de sentido.\n├─ Eixo 2: Diferencie coordenação e subordinação e teste o valor do conectivo no trecho.\n├─ Eixo 3: Exemplo: mas costuma marcar oposição; porque pode introduzir causa ou explicação.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-pt-classes-9",
+          "title": "Busca de questões — Conjunção",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Conjun%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nConjunções articulam termos ou orações e sinalizam relações de sentido.\n\nDiferencie coordenação e subordinação e teste o valor do conectivo no trecho.\n\nExemplo: mas costuma marcar oposição; porque pode introduzir causa ou explicação.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01",
+      "name": "Situações-problema com números racionais nas representações fracionária ou decimal",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-sb8nmfpu9w0",
+          "title": "OPERAÇÕES COM NÚMEROS RACIONAIS (FRAÇÕES E DECIMAIS) 👩‍🏫 PROF GISELE RAMOS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=SB8nMFPU9W0",
+          "author": "Professora Gisele Ramos - Matemática",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01",
+          "title": "Resumo — Situações-problema com números racionais nas representações fracionária ou decimal",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSituações-problema com números racionais nas representações fracionária ou decimal\n\n1. Números racionais admitem representação fracionária com denominador não nulo e representação decimal finita ou periódica.\n\n2. Nas operações, controle sinais, ordem de cálculo e equivalência entre representações.\n\n3. Exemplo: 1/2 + 0,25 = 0,75.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01",
+          "title": "Leituras — Situações-problema com números racionais nas representações fracionária ou decimal",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Situações-problema com números racionais nas representações fracionária ou decimal.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01",
+          "title": "Mapa textual — Situações-problema com números racionais nas representações fracionária ou decimal",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSituações-problema com números racionais nas representações fracionária ou decimal\n├─ Eixo 1: Números racionais admitem representação fracionária com denominador não nulo e representação decimal finita ou periódica.\n├─ Eixo 2: Nas operações, controle sinais, ordem de cálculo e equivalência entre representações.\n├─ Eixo 3: Exemplo: 1/2 + 0,25 = 0,75.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01",
+          "title": "Busca de questões — Situações-problema com números racionais nas representações fracionária ou decimal",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Situa%C3%A7%C3%B5es-problema%20com%20n%C3%BAmeros%20racionais%20nas%20representa%C3%A7%C3%B5es%20fracion%C3%A1ria%20ou%20decimal",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNúmeros racionais admitem representação fracionária com denominador não nulo e representação decimal finita ou periódica.\n\nNas operações, controle sinais, ordem de cálculo e equivalência entre representações.\n\nExemplo: 1/2 + 0,25 = 0,75.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-02",
+      "name": "Mínimo múltiplo comum",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-gfyvcf1orfq",
+          "title": "MMC e MDC na Prática 📚 Aprenda Mínimo Múltiplo Comum e Máximo Divisor Comum Fácil",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gfyvcf1ORfQ",
+          "author": " Mathematics Manual",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-02",
+          "title": "Resumo — Mínimo múltiplo comum",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMínimo múltiplo comum\n\n1. O mínimo múltiplo comum é o menor múltiplo positivo comum aos números dados.\n\n2. Na fatoração, use os maiores expoentes dos fatores primos presentes.\n\n3. Exemplo: MMC de 6 e 8 é 24.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-02",
+          "title": "Leituras — Mínimo múltiplo comum",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Mínimo múltiplo comum.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-02",
+          "title": "Mapa textual — Mínimo múltiplo comum",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMínimo múltiplo comum\n├─ Eixo 1: O mínimo múltiplo comum é o menor múltiplo positivo comum aos números dados.\n├─ Eixo 2: Na fatoração, use os maiores expoentes dos fatores primos presentes.\n├─ Eixo 3: Exemplo: MMC de 6 e 8 é 24.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-02",
+          "title": "Busca de questões — Mínimo múltiplo comum",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20M%C3%ADnimo%20m%C3%BAltiplo%20comum",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nO mínimo múltiplo comum é o menor múltiplo positivo comum aos números dados.\n\nNa fatoração, use os maiores expoentes dos fatores primos presentes.\n\nExemplo: MMC de 6 e 8 é 24.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-03",
+      "name": "Máximo divisor comum",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-gfyvcf1orfq",
+          "title": "MMC e MDC na Prática 📚 Aprenda Mínimo Múltiplo Comum e Máximo Divisor Comum Fácil",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gfyvcf1ORfQ",
+          "author": " Mathematics Manual",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-03",
+          "title": "Resumo — Máximo divisor comum",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMáximo divisor comum\n\n1. O máximo divisor comum é o maior divisor positivo comum aos números dados.\n\n2. Na fatoração, use os fatores comuns com os menores expoentes.\n\n3. Exemplo: MDC de 18 e 24 é 6.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-03",
+          "title": "Leituras — Máximo divisor comum",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Máximo divisor comum.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-03",
+          "title": "Mapa textual — Máximo divisor comum",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMáximo divisor comum\n├─ Eixo 1: O máximo divisor comum é o maior divisor positivo comum aos números dados.\n├─ Eixo 2: Na fatoração, use os fatores comuns com os menores expoentes.\n├─ Eixo 3: Exemplo: MDC de 18 e 24 é 6.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-03",
+          "title": "Busca de questões — Máximo divisor comum",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20M%C3%A1ximo%20divisor%20comum",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nO máximo divisor comum é o maior divisor positivo comum aos números dados.\n\nNa fatoração, use os fatores comuns com os menores expoentes.\n\nExemplo: MDC de 18 e 24 é 6.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-04",
+      "name": "Porcentagem",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-czgsrslminw",
+          "title": "AULA DE MATEMÁTICA BÁSICA - Razão e Proporção, Regra de Três e Porcentagem / BASIC MATHEMATICS CLASS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=czgsrSlMINw",
+          "author": "Professor Manga",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-04",
+          "title": "Resumo — Porcentagem",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPorcentagem\n\n1. Porcentagem representa uma razão de denominador 100.\n\n2. Aumentos e descontos sucessivos usam fatores multiplicativos, não simples soma de taxas.\n\n3. Exemplo: 20% de 150 = 30; desconto de 10% seguido de aumento de 10% gera fator 0,99.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-04",
+          "title": "Leituras — Porcentagem",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Porcentagem.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-04",
+          "title": "Mapa textual — Porcentagem",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPorcentagem\n├─ Eixo 1: Porcentagem representa uma razão de denominador 100.\n├─ Eixo 2: Aumentos e descontos sucessivos usam fatores multiplicativos, não simples soma de taxas.\n├─ Eixo 3: Exemplo: 20% de 150 = 30; desconto de 10% seguido de aumento de 10% gera fator 0,99.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-04",
+          "title": "Busca de questões — Porcentagem",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Porcentagem",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPorcentagem representa uma razão de denominador 100.\n\nAumentos e descontos sucessivos usam fatores multiplicativos, não simples soma de taxas.\n\nExemplo: 20% de 150 = 30; desconto de 10% seguido de aumento de 10% gera fator 0,99.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-05",
+      "name": "Razão e proporção",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-czgsrslminw",
+          "title": "AULA DE MATEMÁTICA BÁSICA - Razão e Proporção, Regra de Três e Porcentagem / BASIC MATHEMATICS CLASS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=czgsrSlMINw",
+          "author": "Professor Manga",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-05",
+          "title": "Resumo — Razão e proporção",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRazão e proporção\n\n1. Razão compara grandezas por divisão; proporção expressa igualdade entre razões.\n\n2. Verifique unidades e a correspondência entre as grandezas.\n\n3. Exemplo: 2/3 = 4/6; nem toda relação entre grandezas é proporcional.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-05",
+          "title": "Leituras — Razão e proporção",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Razão e proporção.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-05",
+          "title": "Mapa textual — Razão e proporção",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRazão e proporção\n├─ Eixo 1: Razão compara grandezas por divisão; proporção expressa igualdade entre razões.\n├─ Eixo 2: Verifique unidades e a correspondência entre as grandezas.\n├─ Eixo 3: Exemplo: 2/3 = 4/6; nem toda relação entre grandezas é proporcional.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-05",
+          "title": "Busca de questões — Razão e proporção",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Raz%C3%A3o%20e%20propor%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRazão compara grandezas por divisão; proporção expressa igualdade entre razões.\n\nVerifique unidades e a correspondência entre as grandezas.\n\nExemplo: 2/3 = 4/6; nem toda relação entre grandezas é proporcional.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-06",
+      "name": "Regra de três simples ou composta",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-czgsrslminw",
+          "title": "AULA DE MATEMÁTICA BÁSICA - Razão e Proporção, Regra de Três e Porcentagem / BASIC MATHEMATICS CLASS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=czgsrSlMINw",
+          "author": "Professor Manga",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-06",
+          "title": "Resumo — Regra de três simples ou composta",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRegra de três simples ou composta\n\n1. Na regra de três, identifique se a dependência é direta ou inversa e se a proporcionalidade é justificável.\n\n2. Em problemas compostos, compare cada grandeza com a incógnita mantendo as demais fixas.\n\n3. Exemplo: ao dobrar trabalhadores com produtividade igual, o tempo para tarefa fixa pode cair à metade.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-06",
+          "title": "Leituras — Regra de três simples ou composta",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Regra de três simples ou composta.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-06",
+          "title": "Mapa textual — Regra de três simples ou composta",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRegra de três simples ou composta\n├─ Eixo 1: Na regra de três, identifique se a dependência é direta ou inversa e se a proporcionalidade é justificável.\n├─ Eixo 2: Em problemas compostos, compare cada grandeza com a incógnita mantendo as demais fixas.\n├─ Eixo 3: Exemplo: ao dobrar trabalhadores com produtividade igual, o tempo para tarefa fixa pode cair à metade.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-06",
+          "title": "Busca de questões — Regra de três simples ou composta",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Regra%20de%20tr%C3%AAs%20simples%20ou%20composta",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNa regra de três, identifique se a dependência é direta ou inversa e se a proporcionalidade é justificável.\n\nEm problemas compostos, compare cada grandeza com a incógnita mantendo as demais fixas.\n\nExemplo: ao dobrar trabalhadores com produtividade igual, o tempo para tarefa fixa pode cair à metade.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-07",
+      "name": "Equações do 1º ou do 2º grau",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-3gqxwqapjxi",
+          "title": "[EQUAÇÕES](7º,8º,9º ANO) TUDO sobre Equações do 1º e 2º grau, Sistemas e Inequações (em CAPÍTULOS!)",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=3gqXWQAPJXI",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-07",
+          "title": "Resumo — Equações do 1º ou do 2º grau",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nEquações do 1º ou do 2º grau\n\n1. Equações do primeiro grau podem ser reduzidas a ax+b=0, com a não nulo; as do segundo grau a ax²+bx+c=0.\n\n2. No segundo grau, o discriminante ajuda a analisar as raízes reais.\n\n3. Exemplo: x²-5x+6=0 tem raízes 2 e 3.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-07",
+          "title": "Leituras — Equações do 1º ou do 2º grau",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Equações do 1º ou do 2º grau.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-07",
+          "title": "Mapa textual — Equações do 1º ou do 2º grau",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nEquações do 1º ou do 2º grau\n├─ Eixo 1: Equações do primeiro grau podem ser reduzidas a ax+b=0, com a não nulo; as do segundo grau a ax²+bx+c=0.\n├─ Eixo 2: No segundo grau, o discriminante ajuda a analisar as raízes reais.\n├─ Eixo 3: Exemplo: x²-5x+6=0 tem raízes 2 e 3.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-07",
+          "title": "Busca de questões — Equações do 1º ou do 2º grau",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Equa%C3%A7%C3%B5es%20do%201%C2%BA%20ou%20do%202%C2%BA%20grau",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nEquações do primeiro grau podem ser reduzidas a ax+b=0, com a não nulo; as do segundo grau a ax²+bx+c=0.\n\nNo segundo grau, o discriminante ajuda a analisar as raízes reais.\n\nExemplo: x²-5x+6=0 tem raízes 2 e 3.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-08",
+      "name": "Sistema de equações do 1º grau",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-3gqxwqapjxi",
+          "title": "[EQUAÇÕES](7º,8º,9º ANO) TUDO sobre Equações do 1º e 2º grau, Sistemas e Inequações (em CAPÍTULOS!)",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=3gqXWQAPJXI",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-08",
+          "title": "Resumo — Sistema de equações do 1º grau",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSistema de equações do 1º grau\n\n1. Um sistema exige que os valores satisfaçam simultaneamente todas as equações.\n\n2. Substituição e adição são métodos de resolução; conferir nas equações originais evita erros.\n\n3. Exemplo: x+y=5 e x-y=1 resultam em x=3 e y=2.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-08",
+          "title": "Leituras — Sistema de equações do 1º grau",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Sistema de equações do 1º grau.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-08",
+          "title": "Mapa textual — Sistema de equações do 1º grau",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSistema de equações do 1º grau\n├─ Eixo 1: Um sistema exige que os valores satisfaçam simultaneamente todas as equações.\n├─ Eixo 2: Substituição e adição são métodos de resolução; conferir nas equações originais evita erros.\n├─ Eixo 3: Exemplo: x+y=5 e x-y=1 resultam em x=3 e y=2.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-08",
+          "title": "Busca de questões — Sistema de equações do 1º grau",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Sistema%20de%20equa%C3%A7%C3%B5es%20do%201%C2%BA%20grau",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nUm sistema exige que os valores satisfaçam simultaneamente todas as equações.\n\nSubstituição e adição são métodos de resolução; conferir nas equações originais evita erros.\n\nExemplo: x+y=5 e x-y=1 resultam em x=3 e y=2.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09",
+      "name": "Grandezas e medidas",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09",
+          "title": "Resumo — Grandezas e medidas",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nGrandezas e medidas\n\n1. Medir é comparar uma grandeza com uma unidade escolhida.\n\n2. Diferencie comprimento, área, volume, capacidade, massa e tempo antes de converter.\n\n3. Exemplo: converter metros em centímetros é diferente de converter metros quadrados em centímetros quadrados.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09",
+          "title": "Leituras — Grandezas e medidas",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Grandezas e medidas.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09",
+          "title": "Mapa textual — Grandezas e medidas",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nGrandezas e medidas\n├─ Eixo 1: Medir é comparar uma grandeza com uma unidade escolhida.\n├─ Eixo 2: Diferencie comprimento, área, volume, capacidade, massa e tempo antes de converter.\n├─ Eixo 3: Exemplo: converter metros em centímetros é diferente de converter metros quadrados em centímetros quadrados.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09",
+          "title": "Busca de questões — Grandezas e medidas",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Grandezas%20e%20medidas",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMedir é comparar uma grandeza com uma unidade escolhida.\n\nDiferencie comprimento, área, volume, capacidade, massa e tempo antes de converter.\n\nExemplo: converter metros em centímetros é diferente de converter metros quadrados em centímetros quadrados.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-10",
+      "name": "Relação entre grandezas: tabela ou gráfico",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-hse1usfkfsg",
+          "title": "Curso de Estatística Enem Interpretação tabelas e gráficos Análise dados tabulados Média Aritmética",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=hSE1USfKfSg",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-10",
+          "title": "Resumo — Relação entre grandezas: tabela ou gráfico",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRelação entre grandezas: tabela ou gráfico\n\n1. Leia título, eixos, unidades, escala, legenda e período de gráficos e tabelas.\n\n2. Diferencie valores absolutos, percentuais e taxas; não compare escalas diferentes sem ajuste.\n\n3. Uma escala truncada pode ampliar visualmente uma diferença pequena.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-10",
+          "title": "Leituras — Relação entre grandezas: tabela ou gráfico",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Relação entre grandezas: tabela ou gráfico.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-10",
+          "title": "Mapa textual — Relação entre grandezas: tabela ou gráfico",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRelação entre grandezas: tabela ou gráfico\n├─ Eixo 1: Leia título, eixos, unidades, escala, legenda e período de gráficos e tabelas.\n├─ Eixo 2: Diferencie valores absolutos, percentuais e taxas; não compare escalas diferentes sem ajuste.\n├─ Eixo 3: Uma escala truncada pode ampliar visualmente uma diferença pequena.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-10",
+          "title": "Busca de questões — Relação entre grandezas: tabela ou gráfico",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Rela%C3%A7%C3%A3o%20entre%20grandezas%3A%20tabela%20ou%20gr%C3%A1fico",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nLeia título, eixos, unidades, escala, legenda e período de gráficos e tabelas.\n\nDiferencie valores absolutos, percentuais e taxas; não compare escalas diferentes sem ajuste.\n\nUma escala truncada pode ampliar visualmente uma diferença pequena.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-11",
+      "name": "Tratamento da informação: média aritmética simples",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-hse1usfkfsg",
+          "title": "Curso de Estatística Enem Interpretação tabelas e gráficos Análise dados tabulados Média Aritmética",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=hSE1USfKfSg",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-11",
+          "title": "Resumo — Tratamento da informação: média aritmética simples",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTratamento da informação: média aritmética simples\n\n1. A média aritmética simples é a soma dos valores dividida pela quantidade de observações.\n\n2. Valores extremos podem deslocar a média; ela não precisa ser um valor observado.\n\n3. Exemplo: a média de 4, 6 e 8 é 6.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-11",
+          "title": "Leituras — Tratamento da informação: média aritmética simples",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Tratamento da informação: média aritmética simples.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-11",
+          "title": "Mapa textual — Tratamento da informação: média aritmética simples",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTratamento da informação: média aritmética simples\n├─ Eixo 1: A média aritmética simples é a soma dos valores dividida pela quantidade de observações.\n├─ Eixo 2: Valores extremos podem deslocar a média; ela não precisa ser um valor observado.\n├─ Eixo 3: Exemplo: a média de 4, 6 e 8 é 6.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-11",
+          "title": "Busca de questões — Tratamento da informação: média aritmética simples",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Tratamento%20da%20informa%C3%A7%C3%A3o%3A%20m%C3%A9dia%20aritm%C3%A9tica%20simples",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nA média aritmética simples é a soma dos valores dividida pela quantidade de observações.\n\nValores extremos podem deslocar a média; ela não precisa ser um valor observado.\n\nExemplo: a média de 4, 6 e 8 é 6.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12",
+      "name": "Noções de Geometria",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12",
+          "title": "Resumo — Noções de Geometria",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNoções de Geometria\n\n1. Geometria estuda formas, medidas e relações espaciais.\n\n2. Separe propriedades de figuras planas das de sólidos; use unidades compatíveis.\n\n3. Exemplo: perímetro mede contorno; área mede superfície; volume mede espaço ocupado.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12",
+          "title": "Leituras — Noções de Geometria",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Noções de Geometria.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12",
+          "title": "Mapa textual — Noções de Geometria",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNoções de Geometria\n├─ Eixo 1: Geometria estuda formas, medidas e relações espaciais.\n├─ Eixo 2: Separe propriedades de figuras planas das de sólidos; use unidades compatíveis.\n├─ Eixo 3: Exemplo: perímetro mede contorno; área mede superfície; volume mede espaço ocupado.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12",
+          "title": "Busca de questões — Noções de Geometria",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20No%C3%A7%C3%B5es%20de%20Geometria",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nGeometria estuda formas, medidas e relações espaciais.\n\nSepare propriedades de figuras planas das de sólidos; use unidades compatíveis.\n\nExemplo: perímetro mede contorno; área mede superfície; volume mede espaço ocupado.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-1",
+      "name": "Adição",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-sb8nmfpu9w0",
+          "title": "OPERAÇÕES COM NÚMEROS RACIONAIS (FRAÇÕES E DECIMAIS) 👩‍🏫 PROF GISELE RAMOS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=SB8nMFPU9W0",
+          "author": "Professora Gisele Ramos - Matemática",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-1",
+          "title": "Resumo — Adição",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdição\n\n1. Some frações equivalentes com denominador comum e alinhe casas decimais nas somas escritas.\n\n2. Controle sinais em somas de números positivos e negativos.\n\n3. Exemplo: 1/3 + 1/6 = 1/2.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-1",
+          "title": "Leituras — Adição",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Adição.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-1",
+          "title": "Mapa textual — Adição",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nAdição\n├─ Eixo 1: Some frações equivalentes com denominador comum e alinhe casas decimais nas somas escritas.\n├─ Eixo 2: Controle sinais em somas de números positivos e negativos.\n├─ Eixo 3: Exemplo: 1/3 + 1/6 = 1/2.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-1",
+          "title": "Busca de questões — Adição",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Adi%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSome frações equivalentes com denominador comum e alinhe casas decimais nas somas escritas.\n\nControle sinais em somas de números positivos e negativos.\n\nExemplo: 1/3 + 1/6 = 1/2.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-2",
+      "name": "Subtração",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-sb8nmfpu9w0",
+          "title": "OPERAÇÕES COM NÚMEROS RACIONAIS (FRAÇÕES E DECIMAIS) 👩‍🏫 PROF GISELE RAMOS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=SB8nMFPU9W0",
+          "author": "Professora Gisele Ramos - Matemática",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-2",
+          "title": "Resumo — Subtração",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubtração\n\n1. Subtrair pode ser interpretado como adicionar o oposto.\n\n2. Em frações, obtenha denominador comum antes de subtrair numeradores.\n\n3. Exemplo: 3/4 - 1/2 = 1/4.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-2",
+          "title": "Leituras — Subtração",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Subtração.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-2",
+          "title": "Mapa textual — Subtração",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubtração\n├─ Eixo 1: Subtrair pode ser interpretado como adicionar o oposto.\n├─ Eixo 2: Em frações, obtenha denominador comum antes de subtrair numeradores.\n├─ Eixo 3: Exemplo: 3/4 - 1/2 = 1/4.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-2",
+          "title": "Busca de questões — Subtração",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Subtra%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSubtrair pode ser interpretado como adicionar o oposto.\n\nEm frações, obtenha denominador comum antes de subtrair numeradores.\n\nExemplo: 3/4 - 1/2 = 1/4.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-3",
+      "name": "Multiplicação",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-sb8nmfpu9w0",
+          "title": "OPERAÇÕES COM NÚMEROS RACIONAIS (FRAÇÕES E DECIMAIS) 👩‍🏫 PROF GISELE RAMOS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=SB8nMFPU9W0",
+          "author": "Professora Gisele Ramos - Matemática",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-3",
+          "title": "Resumo — Multiplicação",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMultiplicação\n\n1. Na multiplicação de frações, multiplique numeradores e denominadores e simplifique quando possível.\n\n2. A regra dos sinais deve ser aplicada sem confundir com adição.\n\n3. Exemplo: 2/3 × 3/5 = 2/5.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-3",
+          "title": "Leituras — Multiplicação",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Multiplicação.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-3",
+          "title": "Mapa textual — Multiplicação",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMultiplicação\n├─ Eixo 1: Na multiplicação de frações, multiplique numeradores e denominadores e simplifique quando possível.\n├─ Eixo 2: A regra dos sinais deve ser aplicada sem confundir com adição.\n├─ Eixo 3: Exemplo: 2/3 × 3/5 = 2/5.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-3",
+          "title": "Busca de questões — Multiplicação",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Multiplica%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNa multiplicação de frações, multiplique numeradores e denominadores e simplifique quando possível.\n\nA regra dos sinais deve ser aplicada sem confundir com adição.\n\nExemplo: 2/3 × 3/5 = 2/5.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-4",
+      "name": "Divisão",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-sb8nmfpu9w0",
+          "title": "OPERAÇÕES COM NÚMEROS RACIONAIS (FRAÇÕES E DECIMAIS) 👩‍🏫 PROF GISELE RAMOS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=SB8nMFPU9W0",
+          "author": "Professora Gisele Ramos - Matemática",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-4",
+          "title": "Resumo — Divisão",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nDivisão\n\n1. Dividir por uma fração não nula equivale a multiplicar pelo seu inverso.\n\n2. Divisão por zero não está definida nos números racionais.\n\n3. Exemplo: 3/4 ÷ 1/2 = 3/2.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-4",
+          "title": "Leituras — Divisão",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Divisão.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-4",
+          "title": "Mapa textual — Divisão",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nDivisão\n├─ Eixo 1: Dividir por uma fração não nula equivale a multiplicar pelo seu inverso.\n├─ Eixo 2: Divisão por zero não está definida nos números racionais.\n├─ Eixo 3: Exemplo: 3/4 ÷ 1/2 = 3/2.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-4",
+          "title": "Busca de questões — Divisão",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Divis%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nDividir por uma fração não nula equivale a multiplicar pelo seu inverso.\n\nDivisão por zero não está definida nos números racionais.\n\nExemplo: 3/4 ÷ 1/2 = 3/2.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-5",
+      "name": "Potenciação",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-ylc2_fs0zaw",
+          "title": "Potenciação e radiciação de números racionais - Matemática - 7º ano – Ensino Fundamental",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=yLc2_fs0zaw",
+          "author": "Canal Futura",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-5",
+          "title": "Resumo — Potenciação",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPotenciação\n\n1. Potência representa multiplicação repetida para expoentes naturais e se estende a outros expoentes com condições próprias.\n\n2. Parênteses mudam o alcance do sinal negativo.\n\n3. Compare: (-2)² = 4 e -2² = -4.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-5",
+          "title": "Leituras — Potenciação",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Potenciação.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-5",
+          "title": "Mapa textual — Potenciação",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPotenciação\n├─ Eixo 1: Potência representa multiplicação repetida para expoentes naturais e se estende a outros expoentes com condições próprias.\n├─ Eixo 2: Parênteses mudam o alcance do sinal negativo.\n├─ Eixo 3: Compare: (-2)² = 4 e -2² = -4.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-5",
+          "title": "Busca de questões — Potenciação",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Potencia%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPotência representa multiplicação repetida para expoentes naturais e se estende a outros expoentes com condições próprias.\n\nParênteses mudam o alcance do sinal negativo.\n\nCompare: (-2)² = 4 e -2² = -4.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-01-6",
+      "name": "Radiciação",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-ylc2_fs0zaw",
+          "title": "Potenciação e radiciação de números racionais - Matemática - 7º ano – Ensino Fundamental",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=yLc2_fs0zaw",
+          "author": "Canal Futura",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-01-6",
+          "title": "Resumo — Radiciação",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRadiciação\n\n1. Radiciação se relaciona com a potenciação; no conjunto dos reais, raízes de índice par exigem radicando não negativo.\n\n2. O símbolo de raiz quadrada indica a raiz principal, não as duas soluções de uma equação.\n\n3. Exemplo: √9=3, enquanto x²=9 admite x=3 e x=-3.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-01-6",
+          "title": "Leituras — Radiciação",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Radiciação.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-01-6",
+          "title": "Mapa textual — Radiciação",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRadiciação\n├─ Eixo 1: Radiciação se relaciona com a potenciação; no conjunto dos reais, raízes de índice par exigem radicando não negativo.\n├─ Eixo 2: O símbolo de raiz quadrada indica a raiz principal, não as duas soluções de uma equação.\n├─ Eixo 3: Exemplo: √9=3, enquanto x²=9 admite x=3 e x=-3.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-01-6",
+          "title": "Busca de questões — Radiciação",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Radicia%C3%A7%C3%A3o",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nRadiciação se relaciona com a potenciação; no conjunto dos reais, raízes de índice par exigem radicando não negativo.\n\nO símbolo de raiz quadrada indica a raiz principal, não as duas soluções de uma equação.\n\nExemplo: √9=3, enquanto x²=9 admite x=3 e x=-3.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-1",
+      "name": "Quantidade",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-1",
+          "title": "Resumo — Quantidade",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nQuantidade\n\n1. Quantidades devem ser associadas à grandeza e à unidade adequadas.\n\n2. Distinga contagem discreta de uma medida contínua e explicite arredondamentos.\n\n3. Exemplo: três objetos é contagem; três litros é medida de capacidade.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-1",
+          "title": "Leituras — Quantidade",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Quantidade.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-1",
+          "title": "Mapa textual — Quantidade",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nQuantidade\n├─ Eixo 1: Quantidades devem ser associadas à grandeza e à unidade adequadas.\n├─ Eixo 2: Distinga contagem discreta de uma medida contínua e explicite arredondamentos.\n├─ Eixo 3: Exemplo: três objetos é contagem; três litros é medida de capacidade.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-1",
+          "title": "Busca de questões — Quantidade",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Quantidade",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nQuantidades devem ser associadas à grandeza e à unidade adequadas.\n\nDistinga contagem discreta de uma medida contínua e explicite arredondamentos.\n\nExemplo: três objetos é contagem; três litros é medida de capacidade.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-2",
+      "name": "Tempo",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-2",
+          "title": "Resumo — Tempo",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTempo\n\n1. Horas, minutos e segundos não seguem conversão decimal entre si.\n\n2. Uma hora corresponde a 60 minutos e um minuto a 60 segundos.\n\n3. Exemplo: 1,5 h corresponde a 1 h 30 min.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-2",
+          "title": "Leituras — Tempo",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Tempo.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-2",
+          "title": "Mapa textual — Tempo",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTempo\n├─ Eixo 1: Horas, minutos e segundos não seguem conversão decimal entre si.\n├─ Eixo 2: Uma hora corresponde a 60 minutos e um minuto a 60 segundos.\n├─ Eixo 3: Exemplo: 1,5 h corresponde a 1 h 30 min.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-2",
+          "title": "Busca de questões — Tempo",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Tempo",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nHoras, minutos e segundos não seguem conversão decimal entre si.\n\nUma hora corresponde a 60 minutos e um minuto a 60 segundos.\n\nExemplo: 1,5 h corresponde a 1 h 30 min.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-3",
+      "name": "Comprimento",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-3",
+          "title": "Resumo — Comprimento",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nComprimento\n\n1. Comprimento mede extensão linear.\n\n2. Entre unidades métricas consecutivas de comprimento, o fator de conversão é 10.\n\n3. Exemplo: 2,4 m = 240 cm.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-3",
+          "title": "Leituras — Comprimento",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Comprimento.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-3",
+          "title": "Mapa textual — Comprimento",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nComprimento\n├─ Eixo 1: Comprimento mede extensão linear.\n├─ Eixo 2: Entre unidades métricas consecutivas de comprimento, o fator de conversão é 10.\n├─ Eixo 3: Exemplo: 2,4 m = 240 cm.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-3",
+          "title": "Busca de questões — Comprimento",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Comprimento",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nComprimento mede extensão linear.\n\nEntre unidades métricas consecutivas de comprimento, o fator de conversão é 10.\n\nExemplo: 2,4 m = 240 cm.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-4",
+      "name": "Superfície",
+      "coverage": "apoio sobre área; complementar com conversão de unidades",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. apoio sobre área; complementar com conversão de unidades. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-4",
+          "title": "Resumo — Superfície",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSuperfície\n\n1. Superfície é medida por unidades de área, que são quadráticas.\n\n2. Ao converter área entre unidades métricas consecutivas, o fator é 100.\n\n3. Exemplo: 1 m² = 10.000 cm².\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-4",
+          "title": "Leituras — Superfície",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Superfície.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-4",
+          "title": "Mapa textual — Superfície",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSuperfície\n├─ Eixo 1: Superfície é medida por unidades de área, que são quadráticas.\n├─ Eixo 2: Ao converter área entre unidades métricas consecutivas, o fator é 100.\n├─ Eixo 3: Exemplo: 1 m² = 10.000 cm².\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-4",
+          "title": "Busca de questões — Superfície",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Superf%C3%ADcie",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nSuperfície é medida por unidades de área, que são quadráticas.\n\nAo converter área entre unidades métricas consecutivas, o fator é 100.\n\nExemplo: 1 m² = 10.000 cm².\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-5",
+      "name": "Capacidade",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-5",
+          "title": "Resumo — Capacidade",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nCapacidade\n\n1. Capacidade pode ser expressa em litros e relacionada ao volume.\n\n2. Um litro corresponde a um decímetro cúbico.\n\n3. Exemplo: 1,5 L = 1.500 mL.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-5",
+          "title": "Leituras — Capacidade",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Capacidade.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-5",
+          "title": "Mapa textual — Capacidade",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nCapacidade\n├─ Eixo 1: Capacidade pode ser expressa em litros e relacionada ao volume.\n├─ Eixo 2: Um litro corresponde a um decímetro cúbico.\n├─ Eixo 3: Exemplo: 1,5 L = 1.500 mL.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-5",
+          "title": "Busca de questões — Capacidade",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Capacidade",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nCapacidade pode ser expressa em litros e relacionada ao volume.\n\nUm litro corresponde a um decímetro cúbico.\n\nExemplo: 1,5 L = 1.500 mL.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-09-6",
+      "name": "Massa",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-6u4r1jfxmos",
+          "title": "Vamos Aprender: Medidas de Capacidade, Massa, Comprimento e Tempo – Litros, Quilos, Metros e Horas!",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=6u4R1JfXmOs",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-09-6",
+          "title": "Resumo — Massa",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMassa\n\n1. Massa e peso são grandezas diferentes; em exercícios escolares, observe a unidade solicitada.\n\n2. Um quilograma corresponde a 1.000 gramas.\n\n3. Exemplo: 2,5 kg = 2.500 g.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-09-6",
+          "title": "Leituras — Massa",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Massa.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-09-6",
+          "title": "Mapa textual — Massa",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMassa\n├─ Eixo 1: Massa e peso são grandezas diferentes; em exercícios escolares, observe a unidade solicitada.\n├─ Eixo 2: Um quilograma corresponde a 1.000 gramas.\n├─ Eixo 3: Exemplo: 2,5 kg = 2.500 g.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-09-6",
+          "title": "Busca de questões — Massa",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Massa",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nMassa e peso são grandezas diferentes; em exercícios escolares, observe a unidade solicitada.\n\nUm quilograma corresponde a 1.000 gramas.\n\nExemplo: 2,5 kg = 2.500 g.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-1",
+      "name": "Forma",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-1",
+          "title": "Resumo — Forma",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nForma\n\n1. Reconheça figuras por suas propriedades, e não pela aparência ou orientação no desenho.\n\n2. Em polígonos, observe lados, vértices, ângulos e paralelismo.\n\n3. Um quadrado continua sendo quadrado quando desenhado inclinado.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-1",
+          "title": "Leituras — Forma",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Forma.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-1",
+          "title": "Mapa textual — Forma",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nForma\n├─ Eixo 1: Reconheça figuras por suas propriedades, e não pela aparência ou orientação no desenho.\n├─ Eixo 2: Em polígonos, observe lados, vértices, ângulos e paralelismo.\n├─ Eixo 3: Um quadrado continua sendo quadrado quando desenhado inclinado.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-1",
+          "title": "Busca de questões — Forma",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Forma",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nReconheça figuras por suas propriedades, e não pela aparência ou orientação no desenho.\n\nEm polígonos, observe lados, vértices, ângulos e paralelismo.\n\nUm quadrado continua sendo quadrado quando desenhado inclinado.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-2",
+      "name": "Ângulos",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-0cnudzmpo8e",
+          "title": "Geometria Plana: Introdução - Ângulos (Aula 1)",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=0CnUdzmpO8E",
+          "author": "Professor Ferretto | ENEM e Vestibulares",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-2",
+          "title": "Resumo — Ângulos",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÂngulos\n\n1. Ângulos podem ser classificados pela medida: agudo, reto, obtuso e raso, entre outros.\n\n2. Ângulos complementares somam 90°; suplementares somam 180°.\n\n3. Exemplo: o suplemento de 70° é 110°.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-2",
+          "title": "Leituras — Ângulos",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Ângulos.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-2",
+          "title": "Mapa textual — Ângulos",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÂngulos\n├─ Eixo 1: Ângulos podem ser classificados pela medida: agudo, reto, obtuso e raso, entre outros.\n├─ Eixo 2: Ângulos complementares somam 90°; suplementares somam 180°.\n├─ Eixo 3: Exemplo: o suplemento de 70° é 110°.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-2",
+          "title": "Busca de questões — Ângulos",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20%C3%82ngulos",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÂngulos podem ser classificados pela medida: agudo, reto, obtuso e raso, entre outros.\n\nÂngulos complementares somam 90°; suplementares somam 180°.\n\nExemplo: o suplemento de 70° é 110°.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-3",
+      "name": "Área",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-3",
+          "title": "Resumo — Área",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÁrea\n\n1. Área quantifica a superfície interna de uma figura plana.\n\n2. Escolha a fórmula conforme as propriedades da figura, usando medidas compatíveis.\n\n3. Exemplo: área do triângulo = base × altura / 2.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-3",
+          "title": "Leituras — Área",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Área.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-3",
+          "title": "Mapa textual — Área",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÁrea\n├─ Eixo 1: Área quantifica a superfície interna de uma figura plana.\n├─ Eixo 2: Escolha a fórmula conforme as propriedades da figura, usando medidas compatíveis.\n├─ Eixo 3: Exemplo: área do triângulo = base × altura / 2.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-3",
+          "title": "Busca de questões — Área",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20%C3%81rea",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nÁrea quantifica a superfície interna de uma figura plana.\n\nEscolha a fórmula conforme as propriedades da figura, usando medidas compatíveis.\n\nExemplo: área do triângulo = base × altura / 2.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-4",
+      "name": "Perímetro",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-4",
+          "title": "Resumo — Perímetro",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPerímetro\n\n1. Perímetro é a soma das medidas dos lados do contorno.\n\n2. Não confunda aumento de perímetro com aumento proporcional de área.\n\n3. Exemplo: um retângulo de lados 3 e 5 tem perímetro 16.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-4",
+          "title": "Leituras — Perímetro",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Perímetro.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-4",
+          "title": "Mapa textual — Perímetro",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPerímetro\n├─ Eixo 1: Perímetro é a soma das medidas dos lados do contorno.\n├─ Eixo 2: Não confunda aumento de perímetro com aumento proporcional de área.\n├─ Eixo 3: Exemplo: um retângulo de lados 3 e 5 tem perímetro 16.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-4",
+          "title": "Busca de questões — Perímetro",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Per%C3%ADmetro",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nPerímetro é a soma das medidas dos lados do contorno.\n\nNão confunda aumento de perímetro com aumento proporcional de área.\n\nExemplo: um retângulo de lados 3 e 5 tem perímetro 16.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-5",
+      "name": "Volume",
+      "coverage": "aula abrangente do assunto pai",
+      "materials": [
+        {
+          "id": "qa-v-oxao0expo_y",
+          "title": "Geometria Básica: Área, Perímetro e Volume - Matemática para Professores",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXAO0eXpO_Y",
+          "author": "Carreiras Educação",
+          "body": "Seleção de apoio para validação. aula abrangente do assunto pai. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-5",
+          "title": "Resumo — Volume",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVolume\n\n1. Volume mede espaço ocupado e usa unidades cúbicas.\n\n2. Em prismas, volume é a área da base multiplicada pela altura.\n\n3. Exemplo: um bloco 2 × 3 × 4 tem volume 24 unidades cúbicas.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-5",
+          "title": "Leituras — Volume",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Volume.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-5",
+          "title": "Mapa textual — Volume",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVolume\n├─ Eixo 1: Volume mede espaço ocupado e usa unidades cúbicas.\n├─ Eixo 2: Em prismas, volume é a área da base multiplicada pela altura.\n├─ Eixo 3: Exemplo: um bloco 2 × 3 × 4 tem volume 24 unidades cúbicas.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-5",
+          "title": "Busca de questões — Volume",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Volume",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nVolume mede espaço ocupado e usa unidades cúbicas.\n\nEm prismas, volume é a área da base multiplicada pela altura.\n\nExemplo: um bloco 2 × 3 × 4 tem volume 24 unidades cúbicas.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-6",
+      "name": "Teorema de Pitágoras",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-jfyfb0ebnry",
+          "title": "TEOREMA DE PITÁGORAS",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=jFyFb0eBNRY",
+          "author": "Gis com Giz Mathematics",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-6",
+          "title": "Resumo — Teorema de Pitágoras",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTeorema de Pitágoras\n\n1. No triângulo retângulo, o quadrado da hipotenusa equivale à soma dos quadrados dos catetos.\n\n2. Identifique o ângulo reto antes de aplicar a relação.\n\n3. Exemplo: catetos 3 e 4 produzem hipotenusa 5.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-6",
+          "title": "Leituras — Teorema de Pitágoras",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Teorema de Pitágoras.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-6",
+          "title": "Mapa textual — Teorema de Pitágoras",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTeorema de Pitágoras\n├─ Eixo 1: No triângulo retângulo, o quadrado da hipotenusa equivale à soma dos quadrados dos catetos.\n├─ Eixo 2: Identifique o ângulo reto antes de aplicar a relação.\n├─ Eixo 3: Exemplo: catetos 3 e 4 produzem hipotenusa 5.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-6",
+          "title": "Busca de questões — Teorema de Pitágoras",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Teorema%20de%20Pit%C3%A1goras",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nNo triângulo retângulo, o quadrado da hipotenusa equivale à soma dos quadrados dos catetos.\n\nIdentifique o ângulo reto antes de aplicar a relação.\n\nExemplo: catetos 3 e 4 produzem hipotenusa 5.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    },
+    {
+      "item_id": "mat-12-7",
+      "name": "Teorema de Tales",
+      "coverage": "específica ou introdutória",
+      "materials": [
+        {
+          "id": "qa-v-7ps21dklwuk",
+          "title": "TEOREMA DE TALES   -  Aula  01",
+          "section": "Videoaulas",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=7ps21dkLwuk",
+          "author": "Canal no YouTube",
+          "body": "Seleção de apoio para validação. específica ou introdutória. Metadados localizados em 29/11/2026; aula não assistida integralmente. Confira adequação ao edital."
+        },
+        {
+          "id": "qa-t-mat-12-7",
+          "title": "Resumo — Teorema de Tales",
+          "section": "Teoria e resumos",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTeorema de Tales\n\n1. Feixes de retas paralelas determinam segmentos proporcionais em transversais.\n\n2. Mantenha a correspondência entre os segmentos ao montar as razões.\n\n3. Não aplique proporcionalidade de Tales sem verificar as condições geométricas.\n\nRevisão ativa: explique os pontos sem consultar e registre suas dúvidas."
+        },
+        {
+          "id": "qa-b-mat-12-7",
+          "title": "Leituras — Teorema de Tales",
+          "section": "Bibliografia",
+          "kind": "text",
+          "body": "Leitura complementar sugerida, não apresentada como bibliografia obrigatória do edital:\nhttps://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf\nConfira a pertinência ao tópico Teorema de Tales.",
+          "source": "https://portal.mec.gov.br/arquivos/pdf/gestar/tpmatematica/mat_tp4.pdf"
+        },
+        {
+          "id": "qa-lei-bncc",
+          "title": "BNCC — referência curricular complementar",
+          "section": "Legislação",
+          "kind": "link",
+          "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+          "body": "Referência curricular complementar para coordenação pedagógica, não é norma específica deste assunto nem substitui a bibliografia exigida."
+        },
+        {
+          "id": "qa-m-mat-12-7",
+          "title": "Mapa textual — Teorema de Tales",
+          "section": "Mapas mentais",
+          "kind": "text",
+          "body": "Material introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nTeorema de Tales\n├─ Eixo 1: Feixes de retas paralelas determinam segmentos proporcionais em transversais.\n├─ Eixo 2: Mantenha a correspondência entre os segmentos ao montar as razões.\n├─ Eixo 3: Não aplique proporcionalidade de Tales sem verificar as condições geométricas.\n└─ Relacione os eixos e elabore um exemplo próprio."
+        },
+        {
+          "id": "qa-qe-mat-12-7",
+          "title": "Busca de questões — Teorema de Tales",
+          "section": "Questões externas",
+          "kind": "link",
+          "url": "https://www.google.com/search?q=site%3Aquestoes.grancursosonline.com.br%20VUNESP%20Teorema%20de%20Tales",
+          "body": "Link de busca externo, sem garantia de resultados ou acesso gratuito. Não cria questões internas. Confira banca, gabarito e contexto."
+        }
+      ],
+      "notes": "Notas de apoio — validação\nMaterial introdutório original gerado por IA para validação. Revise as fontes e o edital; não é transcrição da videoaula nem material oficial da VUNESP.\n\nFeixes de retas paralelas determinam segmentos proporcionais em transversais.\n\nMantenha a correspondência entre os segmentos ao montar as razões.\n\nNão aplique proporcionalidade de Tales sem verificar as condições geométricas.\n\nMinhas dúvidas: completar após estudar.\nPróxima revisão: definir após a primeira sessão."
+    }
+  ]
+}
