@@ -98,61 +98,6 @@ const PromptPanel = lazy(() =>
   import("./PromptPanel").then((module) => ({ default: module.PromptPanel })),
 );
 export default function App() {
-  function renderChildOverview(title: string) {
-    return (
-                  <section className="overview" aria-label={title}>
-                    <div className="section-heading">
-                      <div>
-                        <h2>
-                          {title}
-                        </h2>
-                        <p>
-                          Escolha um item para abrir seus materiais e seu
-                          checklist.
-                        </p>
-                      </div>
-                    </div>
-                    <div className="overview-grid">
-                      {data.nodes
-                        .filter((n) => n.parent_id === selected && !n.catalog_archived)
-                        .sort((a, b) => a.position - b.position)
-                        .map((n) => {
-                          const np = progress(
-                            data.nodes,
-                            data.checks,
-                            n.id,
-                            repo.user,
-                          );
-                          return (
-                            <button
-                              className="overview-card"
-                              key={n.id}
-                              onClick={() => navigate(n.id)}
-                            >
-                              <BookOpen size={23} />
-                              <strong>{n.name}</strong>
-                              <small>
-                                {np.total
-                                  ? `${np.percent}% concluído`
-                                  : "Sem assuntos cadastrados"}
-                              </small>
-                              <progress value={np.percent} max={100} />
-                              <span>
-                                Continuar estudo <ChevronRight size={15} />
-                              </span>
-                            </button>
-                          );
-                        })}
-                    </div>
-                    {!data.nodes.some((n) => n.parent_id === selected) && (
-                      <p className="muted">
-                        Nenhum item cadastrado. Use o botão acima para
-                        adicionar.
-                      </p>
-                    )}
-                  </section>
-    );
-  }
 
   return (
     <AuthGate>
@@ -568,6 +513,62 @@ function Workspace({
         );
       });
   }
+  function renderChildOverview(title: string) {
+    return (
+                  <section className="overview" aria-label={title}>
+                    <div className="section-heading">
+                      <div>
+                        <h2>
+                          {title}
+                        </h2>
+                        <p>
+                          Escolha um item para abrir seus materiais e seu
+                          checklist.
+                        </p>
+                      </div>
+                    </div>
+                    <div className="overview-grid">
+                      {data.nodes
+                        .filter((n) => n.parent_id === selected && !n.catalog_archived)
+                        .sort((a, b) => a.position - b.position)
+                        .map((n) => {
+                          const np = progress(
+                            data.nodes,
+                            data.checks,
+                            n.id,
+                            repo.user,
+                          );
+                          return (
+                            <button
+                              className="overview-card"
+                              key={n.id}
+                              onClick={() => navigate(n.id)}
+                            >
+                              <BookOpen size={23} />
+                              <strong>{n.name}</strong>
+                              <small>
+                                {np.total
+                                  ? `${np.percent}% concluído`
+                                  : "Sem assuntos cadastrados"}
+                              </small>
+                              <progress value={np.percent} max={100} />
+                              <span>
+                                Continuar estudo <ChevronRight size={15} />
+                              </span>
+                            </button>
+                          );
+                        })}
+                    </div>
+                    {!data.nodes.some((n) => n.parent_id === selected) && (
+                      <p className="muted">
+                        Nenhum item cadastrado. Use o botão acima para
+                        adicionar.
+                      </p>
+                    )}
+                  </section>
+    );
+  }
+
   return (
     <FeedbackContext.Provider value={error}>
       <div className={`app-shell ${collapsed ? "sidebar-collapsed" : ""}`}>
